@@ -2,10 +2,10 @@
 # Fatigue Detection 
 
 ## Contents
-* [Home](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki)
-* [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review)
-* [Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Work-Plan)
+<li><a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review:-Abstract#abstract">Abstract</a></li>
+<li><a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review:-Introduction#introduction">Introduction</a></li>
 
-## Abstract
+<h3 id="abstract">Abstract</h3>
 
-## Introduction
+<h3 id="introduction">Introduction</h3>
+
