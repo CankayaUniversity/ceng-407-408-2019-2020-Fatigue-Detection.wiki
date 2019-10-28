@@ -21,3 +21,7 @@
 <p>
 Rapid increase of vehicles in traffic cause increase of accidents that take place in our country.People who are responsible from these accidents 89.5% are the drivers.One of the main cause of these accidents is fatigue driving.
 <\p>
+
+<p>
+There are some already made fatigue detection systems based on lane position, steering wheel movements, pedal use and brain signals(by using sensor attached to skin).They are for analyzing behavior of the driver on the road.
+<\p>
