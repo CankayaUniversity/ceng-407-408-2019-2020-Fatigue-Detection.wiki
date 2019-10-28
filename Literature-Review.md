@@ -6,11 +6,12 @@
 2. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#introduction">Introduction</a></li>
 
 <h3 id="abstract">Abstract</h3>
-<p>In recent years, road accidents have increased significantly. Driver fatigue is one of the major cause of these traffic accidents. Accidents involving sleepy drivers tend to be particularly serious since the sleepy driver doesn’t have a quick enough reaction time, and is too slow to attempt to avoid an accident. Due to these situations, giving drivers early warning that they need to take a break is vital for safe travel. Therefore, there is a need for a system to measure the fatigue level of driver and alert him when he/she feels drowsy to avoid accidents[1] </p>
+<p>  In recent years, road accidents have increased significantly. Driver fatigue is one of the major cause of these traffic accidents. Accidents involving sleepy drivers tend to be particularly serious since the sleepy driver doesn’t have a quick enough reaction time, and is too slow to attempt to avoid an accident. Due to these situations, giving drivers early warning that they need to take a break is vital for safe travel. Therefore, there is a need for a system to measure the fatigue level of driver and alert him when he/she feels drowsy to avoid accidents[1] </p>
 
-<p>Automatic vision-based driver fatigue recognition is one of the most prospective commercial applications based on facial expression analysis technology. Deriving an effective face location from original driver face images is a vital step for successful fatigue facial expression recognition.[2]</p>
+<p>  Automatic vision-based driver fatigue recognition is one of the most prospective commercial applications based on facial expression analysis technology. Deriving an effective face location from original driver face images is a vital step for successful fatigue facial expression recognition.[2]</p>
  
 
 
 <h3 id="introduction">Introduction</h3>
 
+<p>  According to TÜİK, as the end of the December of 2018, there are 22 million vehicles registered in Turkey, 54.2% automobie, 16.4% vans, 14% motorcycle, 8.3% tractors, 3.7% trucks, 2.1% minibuses, 1% buses and 0.3% constituted special purpose vehicles.Over the years vehicle numbers increased steadily as you see down below<\p>
