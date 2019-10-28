@@ -25,10 +25,12 @@ Rapid increase of vehicles in traffic cause increase of accidents that take plac
 <p>
 There are some already made fatigue detection systems based on lane position, steering wheel movements, pedal use and brain signals(by using sensor attached to skin).They are for analyzing behavior of the driver on the road.Our system will use another type of fatigue detection system that is based on face recognition which depends on analyzing the gestures of the driver.It is for detecting symptoms listed below;
 <\p>
+
 * blinking frequency
 * yawn detection
 * head nod
 * fixed gaze
+
 <p>
 If any of these smptoms are detected frequently, system will alert the driver.When drivers are fatigued, their alertness level and response time reduces which can cause an accident. 
 <\p>
