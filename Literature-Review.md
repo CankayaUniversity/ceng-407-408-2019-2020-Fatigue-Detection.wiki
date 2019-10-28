@@ -18,3 +18,6 @@
 <p>
 <img src="https://user-images.githubusercontent.com/48918029/67710772-a7c99d80-f9d1-11e9-8828-972517251c67.png" alt="">
 <\p>
+<p>
+Rapid increase of vehicles in traffic cause increase of accidents that take place in our country.People who are responsible from these accidents 89.5% are the drivers.One of the main cause of these accidents is fatigue driving.
+<\p>
