@@ -14,7 +14,7 @@
 
 <h3 id="introduction">Introduction</h3>
 
-<p>  According to TÜİK, as the end of the December of 2018, there are 22 million vehicles registered in Turkey, 54.2% automobie, 16.4% vans, 14% motorcycle, 8.3% tractors, 3.7% trucks, 2.1% minibuses, 1% buses and 0.3% constituted special purpose vehicles.Over the years vehicle numbers increased steadily as you see down below<\p>
+<p>  According to TÜİK, at the end of the December of 2018, there are 22 million vehicles registered in Turkey, 54.2% automobie, 16.4% vans, 14% motorcycle, 8.3% tractors, 3.7% trucks, 2.1% minibuses, 1% buses and 0.3% constituted special purpose vehicles.Over the years vehicle numbers increased steadily as you see down below<\p>
 <p>
 <img src="https://user-images.githubusercontent.com/48918029/67710772-a7c99d80-f9d1-11e9-8828-972517251c67.png" alt="">
 <\p>
@@ -23,7 +23,7 @@ Rapid increase of vehicles in traffic cause increase of accidents that take plac
 <\p>
 
 <p>
-There are some already made fatigue detection systems based on lane position, steering wheel movements, pedal use and brain signals(by using sensor attached to skin).They are for analyzing behavior of the driver on the road.Our system will use another type of fatigue detection system that is based on face recognition which is based on analyzing the gestures of the driver.It is for detecting symptoms listed below;
+There are some already made fatigue detection systems based on lane position, steering wheel movements, pedal use and brain signals(by using sensor attached to skin).They are for analyzing behavior of the driver on the road.Our system will use another type of fatigue detection system that is based on face recognition which depends on analyzing the gestures of the driver.It is for detecting symptoms listed below;
 <\p>
 
 * blinking frequency
