@@ -15,3 +15,6 @@
 <h3 id="introduction">Introduction</h3>
 
 <p>  According to TÜİK, as the end of the December of 2018, there are 22 million vehicles registered in Turkey, 54.2% automobie, 16.4% vans, 14% motorcycle, 8.3% tractors, 3.7% trucks, 2.1% minibuses, 1% buses and 0.3% constituted special purpose vehicles.Over the years vehicle numbers increased steadily as you see down below<\p>
+<p>
+<img src="https://user-images.githubusercontent.com/48918029/67710772-a7c99d80-f9d1-11e9-8828-972517251c67.png" alt="">
+<\p>
