@@ -1,5 +1,5 @@
 # Driver Fatigue Recognition
- Driver fatigue is a major cause of traffic accidents. If fatigue driving can be detected and stopped in time ,perhaps traffic accidents and loss of lives in traffic accidents  will be reduced. We plan to solve this real life problem with our project with fatigue detection system for drivers.
+ Driver fatigue is a major cause of traffic accidents. If fatigue driving can be detected and stopped in time, perhaps traffic accidents and loss of lives in traffic accidents  will be reduced. We plan to solve this real life problem with our project with fatigue detection system for drivers.
 ### Members:
 * D.Ebru PARLAK
 c1511047@student.cankaya.edu.tr
