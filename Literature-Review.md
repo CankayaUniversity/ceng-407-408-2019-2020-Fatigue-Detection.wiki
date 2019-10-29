@@ -37,3 +37,10 @@ If any of these symptoms are detected frequently, system will alert the driver. 
 <p>
 In our report we will be focusing on how to detect fatigue levels of the drivers and warn them based on its results .In our system we will use image processing, machine learning and statistics in necessary areas.
 <\p>
+
+<h3 id="algorithms">Algorithms</h3>
+
+<p> Hidden Markov Model
+
+Classifying driving state at each time slice separately from it in before and after time slices obviously has less meaning.Therefore, a dynamic fatigue detection model based on Hidden Markov Model (HMM) is proposed in this part. 
+Driver fatigue can be estimated by this model in a probabilistic way using various physiological and contextual information. Electroencephalogram (EEG), Electromyogram (EMG), and respiration signals were simultaneously recorded by wearable sensors and sent to computer by Bluetooth during the real driving.From these physiological information, fatigue likelihood can be achieved using kernel distribution estimate at different time sections.Contextual information offered by specific environmental factors were used as prior of fatigue. As time proceeds, the posterior of fatigue can be gotten dynamically by this HMM-based fatigue recognition method. <\p>
