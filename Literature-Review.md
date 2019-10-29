@@ -19,11 +19,11 @@
 <img src="https://user-images.githubusercontent.com/48918029/67710772-a7c99d80-f9d1-11e9-8828-972517251c67.png" alt="">
 <\p>
 <p>
-Rapid increase of vehicles in traffic cause increase of accidents that take place in our country.People who are responsible from these accidents 89.5% are the drivers.One of the main cause of these accidents is fatigue driving.
+Rapid increase of vehicles in traffic cause increase of accidents that take place in our country. People who are responsible from these accidents 89.5% are the drivers. One of the main cause of these accidents is fatigue driving.
 <\p>
 
 <p>
-There are some already made fatigue detection systems based on lane position, steering wheel movements, pedal use and brain signals(by using sensor attached to skin).They are for analyzing behavior of the driver on the road.Our system will use another type of fatigue detection system that is based on face recognition which depends on analyzing the gestures of the driver.It is for detecting symptoms listed below;
+There are some already made fatigue detection systems based on lane position, steering wheel movements, pedal use and brain signals (by using sensor attached to skin). They are for analyzing behavior of the driver on the road. Our system will use another type of fatigue detection system that is based on face recognition which depends on analyzing the gestures of the driver. It is for detecting symptoms listed below;
 <\p>
 
 * blinking frequency
@@ -32,8 +32,8 @@ There are some already made fatigue detection systems based on lane position, st
 * fixed gaze
 
 <p>
-If any of these smptoms are detected frequently, system will alert the driver.When drivers are fatigued, their alertness level and response time reduces which can cause an accident. 
+If any of these symptoms are detected frequently, system will alert the driver. When drivers are fatigued, their alertness level and response time reduces which can cause an accident. 
 <\p>
 <p>
-In our report we focus on how to detect fatigue levels of the drivers and warn them based on it.In our system we will use image processing, machine learning and statistics in necessary areas.
+In our report we will be focusing on how to detect fatigue levels of the drivers and warn them based on its results .In our system we will use image processing, machine learning and statistics in necessary areas.
 <\p>
