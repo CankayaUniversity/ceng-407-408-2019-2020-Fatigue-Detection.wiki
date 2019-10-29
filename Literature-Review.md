@@ -4,6 +4,9 @@
 ## Contents
 1. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#abstract">Abstract</a></li>
 2. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#introduction">Introduction</a></li>
+3. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#fatig">How to Detect Fatigue Symptoms</a></li>
+4. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#fecerec">Face Recognition</a></li>
+4.1. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#algorithms">Some Examples of Face Recognition Algorithms</a></li> 
 
 
 <h3 id="abstract">Abstract</h3>
@@ -39,7 +42,9 @@ If any of these symptoms are detected frequently, system will alert the driver. 
 In our report we will be focusing on how to detect fatigue levels of the drivers and warn them based on its results .In our system we will use image processing, machine learning and statistics in necessary areas.
 <\p>
 
-<h3 id="algorithms">Algorithms</h3>
+<h3 id="facerec">Face Recognition</h3>
+
+<h3 id="algorithms">Some Examples of Face Recognition Algorithms</h3>
 
 * Hidden Markov Model
 
