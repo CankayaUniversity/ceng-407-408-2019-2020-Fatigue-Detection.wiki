@@ -3,11 +3,11 @@
 ### Members:
 * D.Ebru PARLAK
 c1511047@student.cankaya.edu.tr
-* İrem Kaymakçılar
+* İrem KAYMAKÇILAR
 c1611036@student.cankaya.edu.tr
-* Berkay Ekebaş
+* Berkay EKEBAŞ
 c1611017@student.cankaya.edu.tr
-* Hümeyra Ünal
+* Hümeyra ÜNAL
 c1611060@student.cankaya.edu.tr
 
 ### Advisor:
