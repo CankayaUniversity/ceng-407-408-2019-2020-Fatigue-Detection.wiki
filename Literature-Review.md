@@ -49,3 +49,12 @@ Driver fatigue can be estimated by this model in a probabilistic way using vario
 
 The driver fatigue is measured using single mean,eyecondition, and head gesture are the critical factors offatigue. The face is detected using an AdaBoos algorithm, and then the head gesture is also identified.The eye’s close and open state is detected using active appearance model before the driver fatigue is recognized using PERCLOS.The dynamic and fast method is usedfor real-time detection. The landmarks used in fatiguedetection is improved with Active Appearance model (AAM) by using AdaBoost with CART and helps to reduce extra information from facial features. The accuracy of fatigue detection system and the ability of AAM is improved by using Gabor filter.  AAM are basically statistical models of shape and appearance.  In a nutshell, mean shape and appearance of a dataset and their principal modes of variation are extracted during the training phase. Then, they are used to fit new unseen samples by a combination of mean and deviation seen during the training.
 
+* Procedural Content Generation
+
+Procedural Content Generation (PCG) is the automation of media production.This media can be anything a human would usually author, such as poetry, paintings,music, architectural
+drawings or ﬁlm PCG algorithm is one that either generates a large amount of content for a small investment of input data, or one that adds structure to random noise.
+
+*  Linde, Buzo and Gray
+
+LBG was proposed in 1980. Its original name was.Generalized Lloyd Algorithm (GLA) because it extended the Lloyd's technique  from mono- to kdimensional cases.The name LBG comes from the initials of its authors: Linde, Buzo and Gray. It is an algorithm, that, at every iteration, generates a quantizer whose MQE is less or equal to the previous one.
+This is obtained by a process where the two main necessary conditions for a quantizer to be optimum are alternatively obtained.These two conditions are the Nearest Neighbor Condition (NNC) and the Centroid Condition (CC).
