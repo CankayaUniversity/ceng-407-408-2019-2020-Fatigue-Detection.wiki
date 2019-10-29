@@ -42,8 +42,11 @@ If any of these symptoms are detected frequently, system will alert the driver. 
 In our report we will be focusing on how to detect fatigue levels of the drivers and warn them based on its results .In our system we will use image processing, machine learning and statistics in necessary areas.
 <\p>
 
-<h3 id="facerec">Face Recognition</h3>
+<h3 id="fatig">How to Detect Fatigue Symptoms</h3>
+<p>asdfg<\p>
 
+<h3 id="facerec">Face Recognition</h3>
+<p>asdfg<\p>
 <h3 id="algorithms">Some Examples of Face Recognition Algorithms</h3>
 
 * Hidden Markov Model
