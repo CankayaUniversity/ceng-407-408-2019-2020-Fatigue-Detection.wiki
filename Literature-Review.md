@@ -40,12 +40,12 @@ In our report we will be focusing on how to detect fatigue levels of the drivers
 
 <h3 id="algorithms">Algorithms</h3>
 
-<p> * Hidden Markov Model
+* Hidden Markov Model
 
 Classifying driving state at each time slice separately from it in before and after time slices obviously has less meaning.Therefore, a dynamic fatigue detection model based on Hidden Markov Model (HMM) is proposed in this part. 
 Driver fatigue can be estimated by this model in a probabilistic way using various physiological and contextual information. Electroencephalogram (EEG), Electromyogram (EMG), and respiration signals were simultaneously recorded by wearable sensors and sent to computer by Bluetooth during the real driving.From these physiological information, fatigue likelihood can be achieved using kernel distribution estimate at different time sections.Contextual information offered by specific environmental factors were used as prior of fatigue. As time proceeds, the posterior of fatigue can be gotten dynamically by this HMM-based fatigue recognition method.
 
-<p>* Active Appearance Model
+* Active Appearance Model
 The driver fatigue is measured using single mean,eyecondition, and head gesture are the critical factors offatigue. The face is detected using an AdaBoos algorithm, and then the head gesture is also identified.The eye’s close and open state is detected using active appearance model before the driver fatigue is recognized using PERCLOS. 
 The dynamic and fast method is usedfor real-time detection. The landmarks used in fatiguedetection is improved with Active Appearance model (AAM) by using AdaBoost with CART and helps to reduce extra information from facial features. The accuracy of fatigue detection system and the ability of AAM is improved by using Gabor filter.  AAM are basically statistical models of shape and appearance.  In a nutshell, mean shape and appearance of a dataset and their principal modes of variation are extracted during the training phase. Then, they are used to fit new unseen samples by a combination of mean and deviation seen during the training.
 
