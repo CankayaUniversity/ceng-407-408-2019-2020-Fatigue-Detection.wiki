@@ -1,25 +1,25 @@
 
-# Fatigue Detection 
+# **Fatigue Detection** 
 
 ## Contents
 1. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#abstract">Abstract</a></li>
 2. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#introduction">Introduction</a></li>
 3. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#fecerec">Face Recognition</a></li>
-3.2. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#whatis">What is Face Recognition?</a></li> 
-3.3. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#areas">Facial Recognition Used Areas</a></li> 
-3.4. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#areas">Facial Recognition Used Areas</a></li> 
-3.5. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#benefits">Benefits of Facial Recognition Systems</a></li> 
+   3.1.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#whatis">What is Face Recognition?</a><br/>
+   3.2.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#areas"> Areas Where Facial Recognition Is Used</a><br/> 
+   3.3.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#areas">Facial Recognition Used Areas</a><br/>
+   3.4.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#benefits">Benefits of Facial Recognition Systems</a><br/>
 4. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#fatig">How to Detect Fatigue Symptoms</a></li>
 5. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#references">References</a></li>
 
 
-<h3 id="abstract">Abstract</h3>
+<h2 id="abstract">Abstract</h3>
 <p>  In recent years, road accidents have increased significantly. Driver fatigue is one of the major cause of these traffic accidents. Accidents involving sleepy drivers tend to be particularly serious since the sleepy driver doesn’t have a quick enough reaction time, and is too slow to attempt to avoid an accident. Due to these situations, giving drivers early warning that they need to take a break is vital for safe travel. Therefore, there is a need for a system to measure the fatigue level of driver and alert him when he/she feels drowsy to avoid accidents[1] </p>
 
 <p>  Automatic vision-based driver fatigue recognition is one of the most prospective commercial applications based on facial expression analysis technology. Deriving an effective face location from original driver face images is a vital step for successful fatigue facial expression recognition.[2]</p>
  
 
-<h3 id="introduction">Introduction</h3>
+<h2 id="introduction">Introduction</h3>
 
 <p>  According to TÜİK, at the end of the December of 2018, there are 22 million vehicles registered in Turkey, 54.2% automobie, 16.4% vans, 14% motorcycle, 8.3% tractors, 3.7% trucks, 2.1% minibuses, 1% buses and 0.3% constituted special purpose vehicles.Over the years vehicle numbers increased steadily as you see down below<\p>
 <p>
@@ -45,12 +45,12 @@ If any of these symptoms are detected frequently, system will alert the driver. 
 In our report we will be focusing on how to detect fatigue levels of the drivers and warn them based on its results .In our system we will use image processing, machine learning and statistics in necessary areas.
 <\p>
 
-<h3 id="facerec">Face Recognition</h3>
+<h2 id="facerec">Face Recognition</h3>
 
-<h2 id="whatis">What is Face Recognition?</h2>
+<h3 id="whatis">What is Face Recognition?</h2>
 <p>A facial recognition system is a technology that can identify or verify a person from a digital image or video etc. This system became very popular in recent years. The facial recognition market is expected to grow to $7.7 billion in 2022 from $4 billion in 2017. That’s because facial recognition has all kinds of commercial applications. It can be used for everything from surveillance to marketing.[3]</p>
 
-<h2 id="areas">Facial Recognition Used Areas</h2>
+<h3 id="areas">Areas Where Facial Recognition Is Used</h2>
 <p>Facial Recognition systems have very wide range of usage area. Some of these areas can be listed as follows:
 
 - Mobile phone manufacturers, such as Apple, for consumer security.
@@ -60,7 +60,7 @@ In our report we will be focusing on how to detect fatigue levels of the drivers
 - Business security, as businesses can use facial recognition for entry to their buildings.
 - Marketing, where marketers can use facial recognition to determine age, gender and ethnicity to target specific audiences. [4]</p>
 
-<h2 id="benefits">Benefits of Facial Recognition Systems</h2>
+<h3 id="benefits">Benefits of Facial Recognition Systems</h2>
 <p> We have mentioned that facial recognition systems are used in many areas. These uses also give us many benefits. These can be listed as follows: 
 - No need to physically contact a device for authentication- compared to other contact-based biometric authentication techniques such as fingerprint scanners, which may not work properly if there is dirt on a person’s hand.
 - Improved level of security.
@@ -70,30 +70,33 @@ In our report we will be focusing on how to detect fatigue levels of the drivers
 - Can be used to help automate authentication.[4]
 </p>
 
-<h2 id="algorithms">Some Examples of Face Recognition Algorithms</h2>
+<h3 id="algorithms">Some Examples of Face Recognition Algorithms</h2>
 
-* Hidden Markov Model
-
+**Hidden Markov Model**
+<p>
 Classifying driving state at each time slice separately from it in before and after time slices obviously has less meaning. Therefore, a dynamic fatigue detection model based on Hidden Markov Model (HMM) is proposed in this part. 
 Driver fatigue can be estimated by this model in a probabilistic way using various physiological and contextual information. Electroencephalogram (EEG), Electromyogram (EMG), and respiration signals were simultaneously recorded by wearable sensors and sent to computer by Bluetooth during the real driving. From these physiological information, fatigue likelihood can be achieved using kernel distribution estimate at different time sections. Contextual information offered by specific environmental factors were used as prior of fatigue. As time proceeds, the posterior of fatigue can be obtained dynamically by this HMM-based fatigue recognition method.
+<\p>
 
-* Active Appearance Model
-
+**Active Appearance Model**
+<p>
 The driver fatigue is measured using single mean, eyecondition, and head gesture are the critical factors offatigue. The face is detected using an AdaBoos algorithm, and then the head gesture is also identified. The eye’s close and open state is detected using active appearance model before the driver fatigue is recognized using PERCLOS. The dynamic and fast method is usedfor real-time detection. The landmarks used in fatiguedetection is improved with Active Appearance model (AAM) by using AdaBoost with CART and helps to reduce extra information from facial features. The accuracy of fatigue detection system and the ability of AAM is improved by using Gabor filter.  AAM are basically statistical models of shape and appearance.  In a nutshell, mean shape and appearance of a dataset and their principal modes of variation are extracted during the training phase. Then, they are used to fit new unseen samples by a combination of mean and deviation seen during the training.
+<\p>
 
-* Procedural Content Generation
-
+**Procedural Content Generation**
+<p>
 Procedural Content Generation (PCG) is the automation of media production. This media can be anything a human would usually author, such as poetry, paintings,music, architectural drawings or film PCG algorithm is one that either generates a large amount of content for a small investment of input data, or one that adds structure to random noise.
+<\p>
 
-*  Linde, Buzo and Gray
-
+**Linde, Buzo and Gray**
+<p>
 LBG was proposed in 1980. Its original name was Generalized Lloyd Algorithm (GLA) because it extended the Lloyd's technique  from mono- to kdimensional cases.The name LBG comes from the initials of its authors: Linde, Buzo and Gray. It is an algorithm that at every iteration, generates a quantizer whose MQE is less than or equal to the previous one.
 This is obtained by a process where the two main necessary conditions for a quantizer to be optimum are alternatively obtained. These two conditions are the Nearest Neighbor Condition (NNC) and the Centroid Condition (CC).
-
-<h3 id="fatig">How to Detect Fatigue Symptoms</h3>
+<\p>
+<h2 id="fatig">How to Detect Fatigue Symptoms</h3>
 <p>asdfg<\p>
 
-<h3 id="references">References</h3>
+<h2 id="references">References</h3>
 <p>
 <li>[1]An Improved Fatigue Detection System Based on Behavioral Characteristics of Driver
 https://www.researchgate.net/publication/319895202_An_Improved_Fatigue_Detection_System_Based_on_Behavioral_Characteristics_of_Driver</li>
