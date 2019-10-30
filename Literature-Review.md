@@ -53,22 +53,24 @@ In our report we will be focusing on how to detect fatigue levels of the drivers
 <h3 id="areas">Areas Where Facial Recognition Is Used</h2>
 <p>Facial Recognition systems have very wide range of usage area. Some of these areas can be listed as follows:
 
-- Mobile phone manufacturers, such as Apple, for consumer security.
-- S. government at airports, via The Department of Homeland Security, to identify individuals who may overstay their visas.
-- Law enforcement through collecting mugshots to compare against databases from local, state, and federal resources.
-- Social media, such as Facebook, to tag individuals in photographs.
-- Business security, as businesses can use facial recognition for entry to their buildings.
-- Marketing, where marketers can use facial recognition to determine age, gender and ethnicity to target specific audiences. [4]</p>
+ - Mobile phone manufacturers, such as Apple, for consumer security.
+ - S. government at airports, via The Department of Homeland Security, to identify individuals who may overstay their visas.
+ - Law enforcement through collecting mugshots to compare against databases from local, state, and federal resources.
+ - Social media, such as Facebook, to tag individuals in photographs.
+ - Business security, as businesses can use facial recognition for entry to their buildings.
+ - Marketing, where marketers can use facial recognition to determine age, gender and ethnicity to target specific audiences. [4]</p>
 
 <h3 id="benefits">Benefits of Facial Recognition Systems</h2>
-<p> We have mentioned that facial recognition systems are used in many areas. These uses also give us many benefits. These can be listed as follows: 
-- No need to physically contact a device for authentication- compared to other contact-based biometric authentication techniques such as fingerprint scanners, which may not work properly if there is dirt on a person’s hand.
-- Improved level of security.
-- Requires less processing compared to other biometric authentication techniques.
-- Easy to integrate with existing security features.
-- Accuracy of readings has improved over time.
-- Can be used to help automate authentication.[4]
-</p>
+<p>We have mentioned that facial recognition systems are used in many areas. These uses also give us many benefits. These can be listed as follows:
+<\p><\br>
+<p>
+    ● No need to physically contact a device for authentication-compared to other contact-based biometric authentication techniques such as fingerprint scanners, which may not work properly if there is dirt on a person’s hand.<br\>
+    ● Improved level of security.<br\>
+    ● Requires less processing compared to other biometric authentication techniques.<br\>
+    ● Easy to integrate with existing security features.<br\>
+    ● Accuracy of readings has improved over time.<br\>
+    ● Can be used to help automate authentication.[4]<br\>
+<\p>
 
 <h3 id="algorithms">Some Examples of Face Recognition Algorithms</h2>
 
