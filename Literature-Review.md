@@ -98,7 +98,20 @@ LBG was proposed in 1980. Its original name was Generalized Lloyd Algorithm (GLA
 This is obtained by a process where the two main necessary conditions for a quantizer to be optimum are alternatively obtained. These two conditions are the Nearest Neighbor Condition (NNC) and the Centroid Condition (CC).
 <\p>
 <h2 id="fatig">How to Detect Fatigue Symptoms</h3>
-<p>asdfg<\p>
+<p>Fatigue is a term used to describe an overall feeling of lack of energy.Fatigue is also known as tiredness, reduced energy, physical or mental exhaustion, or lack of motivation. Causes of fatigue can be psychological, physiological, and physical.There some warning signs that seen on fatigued person.
+<\p>
+
+* Tired eyes
+* Tired legs
+* Whole-body tiredness
+* Stiff shoulders
+* Trouble concentrating
+* Weakness or malaise
+* Boredom or lack of motivation
+* Exhaustion, even after sleeping
+* Irritability
+* Nervousness, anxiety, or impatience
+ 
 
 <h2 id="references">References</h3>
 <p>
