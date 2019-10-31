@@ -10,8 +10,8 @@
    3.5.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#benefits">Benefits of Facial Recognition Systems</a><br/>
 3.5.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#algorithms">Some Examples of Face Recognition Algorithms</a><br/>
 4. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#fatig">How to Detect Fatigue Symptoms</a></li>
- 4.1.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#fatigdriver">Detecting the symptoms of fatigue with Driver Behavioral Measures</a></li>
- 4.2.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#fatigcar">Detecting the symptoms of fatigue with Driver Vehicle-Based Measures</a></li>
+ 4.1.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#fatigdriver">Detecting the symptoms of fatigue with Driver Behavioral Measures</a></li><br/>
+ 4.2.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#fatigcar">Detecting the symptoms of fatigue with Driver Vehicle-Based Measures</a></li><br/>
 5. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#references">References</a></li>
 
 
@@ -27,7 +27,7 @@
 <p align="center">
 <img src="https://user-images.githubusercontent.com/48918029/67710772-a7c99d80-f9d1-11e9-8828-972517251c67.png" alt="">
 <br>
-Figure 1 - Total Vehicle Numbers in Turkey
+Figure 1 - Comparison of Total Vehicle Numbers in Turkey
 <\p>
 <p>
 Rapid increase of vehicles in traffic cause increase of accidents that take place in our country. People who are responsible from these accidents 89.5% are the drivers. One of the main cause of these accidents is fatigue driving.
@@ -121,9 +121,9 @@ This is obtained by a process where the two main necessary conditions for a quan
 
 <h3 id="fatigcar">Detecting the symptoms of fatigue with Vehicle-Based Measures</h3> 
 <p>
-Other than drivers apperance we can measure the fatigue based on the driving performance which forms on the way they control the vehicle. These measures include steering wheel movement(SWM), speed variability and standard deviation of lateral position [5-8]. Car manufacturers such as Mercedes (MERCEDES Attention Assist™) [9] and Volvo (Driver Alert Control) [10] use this technique to evaluate driver drowsiness.
+Other than drivers apperance we can measure the fatigue based on the driving performance which forms on the way they control the vehicle. These measures include steering wheel movement(SWM), speed variability and standard deviation of lateral position [10]. Car manufacturers such as Mercedes (MERCEDES Attention Assist™) and Volvo (Driver Alert Control) use this technique to evaluate driver drowsiness.
 These symptoms usually occur during the later stage of fatigue.Furthermore, these measures are highly dependent upon road geometry and are effective in a limited range of conditions. When exposed to real environments with substantial
-variation, these systems often fail to function effectively [11,12].
+variation, these systems often fail to function effectively [11].
 <\p>
 <h2 id="references">References</h2>
 <p>
@@ -154,35 +154,9 @@ variation, these systems often fail to function effectively [11,12].
 [9]<a href="https://link.springer.com/chapter/10.1007/BFb0098220">https://link.springer.com/chapter/10.1007/BFb0098220</a>
 <br>
 <br>
-[10]Tunçer, O.; Güvenç, L.; Co¸skun, F. Vision based lane keeping assistance control triggered by a driver
-inattention monitor. In Proceedings of the International Conference on Systems Man and Cybernetics (SMC),
-Istanbul, Turkey, 10–13 October 2010.
+[10]<a href="http://www.inescporto.pt/~jsc/publications/conferences/2018LicinioEUVIP.pdf">http://www.inescporto.pt/~jsc/publications/conferences/2018LicinioEUVIP.pdf</a>
 <br>
 <br>
-[11] Sayed, R.; Eskandarian, A. Unobtrusive drowsiness detection by neural network learning of driver steering.
-J. Automob. Eng. 2001, 215, 969–975. [CrossRef]
-Sensors 2017, 17, 1991 14 of 16.
+[11]<a href="https://pdfs.semanticscholar.org/d77e/c188ca65bca836ea7b54058e9c2af8424dc6.pdf?_ga=2.214630871.1947781020.1572535074-2031531292.1572535074">https://pdfs.semanticscholar.org/d77e/c188ca65bca836ea7b54058e9c2af8424dc6.pdf?_ga=2.214630871.1947781020.1572535074-2031531292.1572535074</a>
 <br>
 <br>
-[12] Pomerleau, D. RALPH: Rapidly adapting lateral position handler. In Proceedings of the Intelligent Vehicles’
-Symposium, Detroit, MI, USA, 25–26 September 1995.
-<br>
-<br>
-[13] Thiffault, P.; Bergeron, J. Monotony of road environment and driver fatigue: A simulator study.
-Accid. Anal. Prev. 2003, 35, 381–391. [CrossRef]
-<br>
-<br>
-[14]Mbusa, “Attention Assist - Vehicle Safety
-Video — Mercedes-Benz.” [Online].<a href="https://www.mbusa.com/mercedes/technology/videos/detail/titlesafety/videoId-710835ab8d127410VgnVCM100000ccec1e35RCRD"> Available</a>
-<br>
-<br>
-[15]VolvoCars, “Volvo Cars Support.” [Online].<a href="https://support.volvocars.com/enCA/cars/Pages/owners-manual.aspx?mc=v526t8hbat&my=
-2016&sw=15w46&article=2212bb11e5e1c274c0a8015154096fb6">Available</a>
-<br>
-<br>
-[16] Vural, E. Video-based detection of driver fatigue. Ph.D. Thesis, Sabanci University, Istanbul, Turkey, 2009.
-<br>
-<br>
-[17] Khushaba, R.N.; Kodagoda, S.; Lal, S.; Dissanayake, G. Intelligent driver drowsiness detection system using
-Uncorrelated Fuzzy Locality Preserving Analysis. In Proceedings of the Intelligent Robots and Systems
-(IROS) Conference, San Francisco, CA, USA, 25–30 September 2011<\p>
