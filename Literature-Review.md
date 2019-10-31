@@ -16,9 +16,9 @@
 
 
 <h2 id="abstract">Abstract</h3>
-<p>  In recent years, road accidents have increased significantly. Driver fatigue is one of the major cause of these traffic accidents. Accidents involving sleepy drivers tend to be particularly serious since the sleepy driver doesn’t have a quick enough reaction time, and is too slow to attempt to avoid an accident. Due to these situations, giving drivers early warning that they need to take a break is vital for safe travel. Therefore, there is a need for a system to measure the fatigue level of driver and alert him when he/she feels drowsy to avoid accidents[1] </p>
+<p>  In recent years, road accidents have increased significantly. Driver fatigue is one of the major cause of these traffic accidents. Accidents involving sleepy drivers tend to be particularly serious since the sleepy driver doesn’t have a quick enough reaction time, and is too slow to attempt to avoid an accident. Due to these situations, giving drivers early warning that they need to take a break is vital for safe travel. Therefore, there is a need for a system to measure the fatigue level of driver and alert him when he/she feels drowsy to avoid accidents[1]. </p>
 
-<p>  Automatic vision-based driver fatigue recognition is one of the most prospective commercial applications based on facial expression analysis technology. Deriving an effective face location from original driver face images is a vital step for successful fatigue facial expression recognition.[2]</p>
+<p>  Automatic vision-based driver fatigue recognition is one of the most prospective commercial applications based on facial expression analysis technology. Deriving an effective face location from original driver face images is a vital step for successful fatigue facial expression recognition[2].</p>
  
 
 <h2 id="introduction">Introduction</h3>
@@ -26,7 +26,7 @@
 <p>  According to TÜİK, at the end of the December of 2018, there are 22 million vehicles registered in Turkey, 54.2% automobie, 16.4% vans, 14% motorcycle, 8.3% tractors, 3.7% trucks, 2.1% minibuses, 1% buses and 0.3% constituted special purpose vehicles.Over the years vehicle numbers increased steadily as you see down below<\p>
 <p align="center">
 <img src="https://user-images.githubusercontent.com/48918029/67710772-a7c99d80-f9d1-11e9-8828-972517251c67.png" alt="">
-<br>
+<br/>
 Figure 1 - Comparison of Total Vehicle Numbers in Turkey
 <\p>
 <p>
@@ -80,7 +80,7 @@ In our report we will be focusing on how to detect fatigue levels of the drivers
 
 <h3 id="algorithms">Some Examples of Face Recognition Algorithms</h2>
 
-<p>This section contains information about facial recognition algorithms that is used for fatigue detection<\p>
+<p>This section contains information about facial recognition algorithms that is used for fatigue detection:<\p>
 
 **Hidden Markov Model**
 <p>
@@ -95,7 +95,7 @@ The driver fatigue is measured using single mean using eyecondition, and head ge
 
 **Procedural Content Generation**
 <p>
-Procedural Content Generation (PCG) is the automation of media production. This media can be anything a human would usually author, such as poetry, paintings,music, architectural drawings or film PCG algorithm is one that either generates a large amount of content for a small investment of input data, or one that adds structure to random noise.[7]
+Procedural Content Generation (PCG) is the automation of media production. This media can be anything a human would usually author, such as poetry, paintings, music, architectural drawings or film PCG algorithm is one that either generates a large amount of content for a small investment of input data, or one that adds structure to random noise.[7]
 <\p>
 
 **Linde, Buzo and Gray**
@@ -104,8 +104,11 @@ LBG was proposed in 1980. Its original name was Generalized Lloyd Algorithm (GLA
 This is obtained by a process where the two main necessary conditions for a quantizer to be optimum are alternatively obtained. These two conditions are the Nearest Neighbor Condition (NNC) and the Centroid Condition (CC).[8]
 <\p>
 <h2 id="fatig">How to Detect Fatigue Symptoms</h2>
+<br/>
+<img src="https://user-images.githubusercontent.com/48918029/67976643-882bb280-fc27-11e9-85b7-3b9b464083c8.jpeg" alt="">
+<br/>
 <h3 id="fatigdriver">Detecting the symptoms of fatigue with Driver Behavioral Measures</h3>
-<p>Fatigue is a term used to describe an overall feeling of lack of energy. Fatigue is also known as tiredness, reduced energy, physical or mental exhaustion, or lack of motivation. Causes of fatigue can be psychological, physiological, and physical.There some warning signs that seen on fatigued person.
+<p>Fatigue is a term used to describe an overall feeling of lack of energy. Fatigue is also known as tiredness, reduced energy, physical or mental exhaustion, or lack of motivation. Causes of fatigue can be psychological, physiological, and physical. There some warning signs that seen on fatigued person.
 <\p>
 
 * Tired eyes
@@ -120,6 +123,9 @@ This is obtained by a process where the two main necessary conditions for a quan
 * Nervousness, anxiety, or impatience
 
 <h3 id="fatigcar">Detecting the symptoms of fatigue with Vehicle-Based Measures</h3> 
+<br/>
+<img src="https://user-images.githubusercontent.com/48918029/67976369-03d92f80-fc27-11e9-9da3-09671a2ddf34.png" alt="">
+<br/>
 <p>
 Other than drivers apperance we can measure the fatigue based on the driving performance which forms on the way they control the vehicle. These measures include steering wheel movement(SWM), speed variability and standard deviation of lateral position [10]. Car manufacturers such as Mercedes (MERCEDES Attention Assist™) and Volvo (Driver Alert Control) use this technique to evaluate driver drowsiness.
 These symptoms usually occur during the later stage of fatigue.Furthermore, these measures are highly dependent upon road geometry and are effective in a limited range of conditions. When exposed to real environments with substantial
