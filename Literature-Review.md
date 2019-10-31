@@ -22,8 +22,10 @@
 <h2 id="introduction">Introduction</h3>
 
 <p>  According to TÜİK, at the end of the December of 2018, there are 22 million vehicles registered in Turkey, 54.2% automobie, 16.4% vans, 14% motorcycle, 8.3% tractors, 3.7% trucks, 2.1% minibuses, 1% buses and 0.3% constituted special purpose vehicles.Over the years vehicle numbers increased steadily as you see down below<\p>
-<p>
+<p align="center">
 <img src="https://user-images.githubusercontent.com/48918029/67710772-a7c99d80-f9d1-11e9-8828-972517251c67.png" alt="">
+<br>
+Figure 1
 <\p>
 <p>
 Rapid increase of vehicles in traffic cause increase of accidents that take place in our country. People who are responsible from these accidents 89.5% are the drivers. One of the main cause of these accidents is fatigue driving.
@@ -54,7 +56,7 @@ In our report we will be focusing on how to detect fatigue levels of the drivers
 <p>Facial Recognition systems have very wide range of usage area. Some of these areas can be listed as follows:
 
  - Mobile phone manufacturers, such as Apple, for consumer security.
- - S. government at airports, via The Department of Homeland Security, to identify individuals who may overstay their visas.
+ - Government at airports, via The Department of Homeland Security, to identify individuals who may overstay their visas.
  - Law enforcement through collecting mugshots to compare against databases from local, state, and federal resources.
  - Social media, such as Facebook, to tag individuals in photographs.
  - Business security, as businesses can use facial recognition for entry to their buildings.
@@ -98,7 +100,7 @@ LBG was proposed in 1980. Its original name was Generalized Lloyd Algorithm (GLA
 This is obtained by a process where the two main necessary conditions for a quantizer to be optimum are alternatively obtained. These two conditions are the Nearest Neighbor Condition (NNC) and the Centroid Condition (CC).
 <\p>
 <h2 id="fatig">How to Detect Fatigue Symptoms</h3>
-<p>Fatigue is a term used to describe an overall feeling of lack of energy.Fatigue is also known as tiredness, reduced energy, physical or mental exhaustion, or lack of motivation. Causes of fatigue can be psychological, physiological, and physical.There some warning signs that seen on fatigued person.
+<p>Fatigue is a term used to describe an overall feeling of lack of energy. Fatigue is also known as tiredness, reduced energy, physical or mental exhaustion, or lack of motivation. Causes of fatigue can be psychological, physiological, and physical.There some warning signs that seen on fatigued person.
 <\p>
 
 * Tired eyes
@@ -115,8 +117,7 @@ This is obtained by a process where the two main necessary conditions for a quan
 
 <h2 id="references">References</h3>
 <p>
-<li>[1]An Improved Fatigue Detection System Based on Behavioral Characteristics of Driver
-https://www.researchgate.net/publication/319895202_An_Improved_Fatigue_Detection_System_Based_on_Behavioral_Characteristics_of_Driver</li>
-<li>[2]https://www.sciencedirect.com/science/article/pii/S0030402615009523?via%3Dihub</li>
-<li>[3]https://us.norton.com/internetsecurity-iot-how-facial-recognition-software-works.html</li>
-<li>[4]https://searchenterpriseai.techtarget.com/definition/facial-recognition<\p></li>
+<li>[1]<a href="https://www.researchgate.net/publication/319895202_An_Improved_Fatigue_Detection_System_Based_on_Behavioral_Characteristics_of_Driver">An Improved Fatigue Detection System Based on Behavioral Characteristics of Driver</a></li>
+<li>[2]<a href="https://www.sciencedirect.com/science/article/pii/S0030402615009523?via%3Dihub">https://www.sciencedirect.com/science/article/pii/S0030402615009523?via%3Dihub</a></li>
+<li>[3]<a href="https://us.norton.com/internetsecurity-iot-how-facial-recognition-software-works.html">https://us.norton.com/internetsecurity-iot-how-facial-recognition-software-works.html</a></li>
+<li>[4]<a href="https://searchenterpriseai.techtarget.com/definition/facial-recognition">https://searchenterpriseai.techtarget.com/definition/facial-recognition</a><\p></li>
