@@ -66,7 +66,7 @@ In our report we will be focusing on how to detect fatigue levels of the drivers
 
 <h3 id="benefits">Benefits of Facial Recognition Systems</h2>
 <p>We have mentioned that facial recognition systems are used in many areas. These uses also give us many benefits. These can be listed as follows:
-<\p><\br>
+<\p>
 <p>
 <lu>
     <li>No need to physically contact a device for authentication-compared to other contact-based biometric authentication techniques such as fingerprint scanners, which may not work properly if there is dirt on a person’s hand.</li>
@@ -80,28 +80,28 @@ In our report we will be focusing on how to detect fatigue levels of the drivers
 
 <h3 id="algorithms">Some Examples of Face Recognition Algorithms</h2>
 
-<p>In this section we will give someinformation about facial recognition algorithms that is used for fatigue detection<\p>
+<p>This section contains information about facial recognition algorithms that is used for fatigue detection<\p>
 
 **Hidden Markov Model**
 <p>
 Classifying driving state at each time slice separately from it in before and after time slices obviously has less meaning. Therefore, a dynamic fatigue detection model based on Hidden Markov Model (HMM) is proposed in this part. 
-Driver fatigue can be estimated by this model in a probabilistic way using various physiological and contextual information. Electroencephalogram (EEG), Electromyogram (EMG), and respiration signals were simultaneously recorded by wearable sensors and sent to computer by Bluetooth during the real driving. From these physiological information, fatigue likelihood can be achieved using kernel distribution estimate at different time sections. Contextual information offered by specific environmental factors were used as prior of fatigue. As time proceeds, the posterior of fatigue can be obtained dynamically by this HMM-based fatigue recognition method.
+Driver fatigue can be estimated by this model in a probabilistic way using various physiological and contextual information. Electroencephalogram (EEG), Electromyogram (EMG), and respiration signals were simultaneously recorded by wearable sensors and sent to computer by Bluetooth during the real driving. From these physiological information, fatigue likelihood can be achieved using kernel distribution estimate at different time sections. Contextual information offered by specific environmental factors were used as prior of fatigue. As time proceeds, the posterior of fatigue can be obtained dynamically by this HMM-based fatigue recognition method.[5]
 <\p>
 
 **Active Appearance Model**
 <p>
-The driver fatigue is measured using single mean using eyecondition, and head gesture which are the critical factors of fatigue. The face is detected using an AdaBoos algorithm, and then the head gesture is also identified. The eye’s close and open state is detected using active appearance model before the driver fatigue is recognized using PERCLOS. The dynamic and fast method is used for real-time detection. The landmarks used in fatigue detection is improved with Active Appearance model (AAM) by using AdaBoost with CART and helps to reduce extra information from facial features. The accuracy of fatigue detection system and the ability of AAM is improved by using Gabor filter.AAMs are basically statistical models of shape and appearance.  In a nutshell, mean shape and appearance of a dataset and their principal modes of variation are extracted during the training phase. Then, they are used to fit new unseen samples by a combination of mean and deviation seen during the training.
+The driver fatigue is measured using single mean using eyecondition, and head gesture which are the critical factors of fatigue. The face is detected using an AdaBoos algorithm, and then the head gesture is also identified. The eye’s close and open state is detected using active appearance model before the driver fatigue is recognized using PERCLOS. The dynamic and fast method is used for real-time detection. The landmarks used in fatigue detection is improved with Active Appearance model (AAM) by using AdaBoost with CART and helps to reduce extra information from facial features. The accuracy of fatigue detection system and the ability of AAM is improved by using Gabor filter.AAMs are basically statistical models of shape and appearance.  In a nutshell, mean shape and appearance of a dataset and their principal modes of variation are extracted during the training phase. Then, they are used to fit new unseen samples by a combination of mean and deviation seen during the training.[6]
 <\p>
 
 **Procedural Content Generation**
 <p>
-Procedural Content Generation (PCG) is the automation of media production. This media can be anything a human would usually author, such as poetry, paintings,music, architectural drawings or film PCG algorithm is one that either generates a large amount of content for a small investment of input data, or one that adds structure to random noise.
+Procedural Content Generation (PCG) is the automation of media production. This media can be anything a human would usually author, such as poetry, paintings,music, architectural drawings or film PCG algorithm is one that either generates a large amount of content for a small investment of input data, or one that adds structure to random noise.[7]
 <\p>
 
 **Linde, Buzo and Gray**
 <p>
-LBG was proposed in 1980. Its original name was Generalized Lloyd Algorithm (GLA) because it extended the Lloyd's technique  from mono- to kdimensional cases.The name LBG comes from the initials of its authors: Linde, Buzo and Gray. It is an algorithm that at every iteration, generates a quantizer whose MQE is less than or equal to the previous one.
-This is obtained by a process where the two main necessary conditions for a quantizer to be optimum are alternatively obtained. These two conditions are the Nearest Neighbor Condition (NNC) and the Centroid Condition (CC).
+LBG was proposed in 1980. Its original name was Generalized Lloyd Algorithm (GLA) because it extended the Lloyd's technique  from mono- to kdimensional cases. The name LBG comes from the initials of its authors: Linde, Buzo and Gray. It is an algorithm that at every iteration, generates a quantizer whose MQE is less than or equal to the previous one.
+This is obtained by a process where the two main necessary conditions for a quantizer to be optimum are alternatively obtained. These two conditions are the Nearest Neighbor Condition (NNC) and the Centroid Condition (CC).[8]
 <\p>
 <h2 id="fatig">How to Detect Fatigue Symptoms</h2>
 <h3 id="fatigdriver">Detecting the symptoms of fatigue with Driver Behavioral Measures</h3>
@@ -121,7 +121,7 @@ This is obtained by a process where the two main necessary conditions for a quan
 
 <h3 id="fatigcar">Detecting the symptoms of fatigue with Vehicle-Based Measures</h3> 
 <p>
-Other than drivers apperance we can measure the fatigue based on the driving performance which forms on the way they control the vehicle.These measures include steering wheel movement(SWM), speed variability and standard deviation of lateral position [5-8].Car manufacturers such as Mercedes (MERCEDES Attention Assist™) [9] and Volvo (Driver Alert Control) [10] use this technique to evaluate driver drowsiness.
+Other than drivers apperance we can measure the fatigue based on the driving performance which forms on the way they control the vehicle. These measures include steering wheel movement(SWM), speed variability and standard deviation of lateral position [5-8]. Car manufacturers such as Mercedes (MERCEDES Attention Assist™) [9] and Volvo (Driver Alert Control) [10] use this technique to evaluate driver drowsiness.
 These symptoms usually occur during the later stage of fatigue.Furthermore, these measures are highly dependent upon road geometry and are effective in a limited range of conditions. When exposed to real environments with substantial
 variation, these systems often fail to function effectively [11,12].
 <\p>
@@ -139,35 +139,50 @@ variation, these systems often fail to function effectively [11,12].
 [4]<a href="https://searchenterpriseai.techtarget.com/definition/facial-recognition">https://searchenterpriseai.techtarget.com/definition/facial-recognition</a>
 <br>
 <br>
-[5]Tunçer, O.; Güvenç, L.; Co¸skun, F. Vision based lane keeping assistance control triggered by a driver
+[5]<a href="https://www.researchgate.net/publication/304456168_Dynamic_Driver_Fatigue_Detection_Using_Hidden_Markov_Model_in_Real_Driving_Condition ">https://www.researchgate.net/publication/304456168_Dynamic_Driver_Fatigue_Detection_Using_Hidden_Markov_Model_in_Real_Driving_Condition </a>
+<br>
+<br>
+[6]<a href="https://www.cs.cmu.edu/~efros/courses/LBMV07/Papers/cootes-eccv-98.pdf">https://www.cs.cmu.edu/~efros/courses/LBMV07/Papers/cootes-eccv-98.pdf</a>
+<br>
+<br>
+[7]<a href="https://pdfs.semanticscholar.org/892f/a8cadedc265d41dd4d0680274fc7c9afa536.pdf">https://pdfs.semanticscholar.org/892f/a8cadedc265d41dd4d0680274fc7c9afa536.pdf</a>
+<br>
+<br>
+[8]<a href="http://pcg.wikidot.com/category-pcg-algorithms">http://pcg.wikidot.com/category-pcg-algorithms</a>
+<br>
+<br>
+[9]<a href="https://link.springer.com/chapter/10.1007/BFb0098220">https://link.springer.com/chapter/10.1007/BFb0098220</a>
+<br>
+<br>
+[10]Tunçer, O.; Güvenç, L.; Co¸skun, F. Vision based lane keeping assistance control triggered by a driver
 inattention monitor. In Proceedings of the International Conference on Systems Man and Cybernetics (SMC),
 Istanbul, Turkey, 10–13 October 2010.
 <br>
 <br>
-[6] Sayed, R.; Eskandarian, A. Unobtrusive drowsiness detection by neural network learning of driver steering.
+[11] Sayed, R.; Eskandarian, A. Unobtrusive drowsiness detection by neural network learning of driver steering.
 J. Automob. Eng. 2001, 215, 969–975. [CrossRef]
 Sensors 2017, 17, 1991 14 of 16.
 <br>
 <br>
-[7] Pomerleau, D. RALPH: Rapidly adapting lateral position handler. In Proceedings of the Intelligent Vehicles’
+[12] Pomerleau, D. RALPH: Rapidly adapting lateral position handler. In Proceedings of the Intelligent Vehicles’
 Symposium, Detroit, MI, USA, 25–26 September 1995.
 <br>
 <br>
-[8] Thiffault, P.; Bergeron, J. Monotony of road environment and driver fatigue: A simulator study.
+[13] Thiffault, P.; Bergeron, J. Monotony of road environment and driver fatigue: A simulator study.
 Accid. Anal. Prev. 2003, 35, 381–391. [CrossRef]
 <br>
 <br>
-[9]Mbusa, “Attention Assist - Vehicle Safety
+[14]Mbusa, “Attention Assist - Vehicle Safety
 Video — Mercedes-Benz.” [Online].<a href="https://www.mbusa.com/mercedes/technology/videos/detail/titlesafety/videoId-710835ab8d127410VgnVCM100000ccec1e35RCRD"> Available</a>
 <br>
 <br>
-[10]VolvoCars, “Volvo Cars Support.” [Online].<a href="https://support.volvocars.com/enCA/cars/Pages/owners-manual.aspx?mc=v526t8hbat&my=
+[15]VolvoCars, “Volvo Cars Support.” [Online].<a href="https://support.volvocars.com/enCA/cars/Pages/owners-manual.aspx?mc=v526t8hbat&my=
 2016&sw=15w46&article=2212bb11e5e1c274c0a8015154096fb6">Available</a>
 <br>
 <br>
-[11] Vural, E. Video-based detection of driver fatigue. Ph.D. Thesis, Sabanci University, Istanbul, Turkey, 2009.
+[16] Vural, E. Video-based detection of driver fatigue. Ph.D. Thesis, Sabanci University, Istanbul, Turkey, 2009.
 <br>
 <br>
-[12] Khushaba, R.N.; Kodagoda, S.; Lal, S.; Dissanayake, G. Intelligent driver drowsiness detection system using
+[17] Khushaba, R.N.; Kodagoda, S.; Lal, S.; Dissanayake, G. Intelligent driver drowsiness detection system using
 Uncorrelated Fuzzy Locality Preserving Analysis. In Proceedings of the Intelligent Robots and Systems
 (IROS) Conference, San Francisco, CA, USA, 25–30 September 2011<\p>
