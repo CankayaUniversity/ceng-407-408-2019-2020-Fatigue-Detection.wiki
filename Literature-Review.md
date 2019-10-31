@@ -52,7 +52,7 @@ In our report we will be focusing on how to detect fatigue levels of the drivers
 <h2 id="facerec">Face Recognition</h3>
 
 <h3 id="whatis">What is Face Recognition?</h2>
-<p>A facial recognition system is a technology that can identify or verify a person from a digital image or video etc. This system became very popular in recent years. The facial recognition market is expected to grow to $7.7 billion in 2022 from $4 billion in 2017. That’s because facial recognition has all kinds of commercial applications. It can be used for everything from surveillance to marketing.[3]</p>
+<p>Facial recognition system is a technology that can identify or verify a person from a digital image or video etc. As compared with other biometrics systems using fingerprint and iris etc. face recognition has distinctive advantages because of its non-contact process. The images can be caught from a distance without any necessary interaction with the person. These systems became very popular in recent years. The facial recognition market is expected to grow to $7.7 billion in 2022 from $4 billion in 2017. That’s because facial recognition has all kinds of commercial applications. It can be used for everything from surveillance to marketing.[3]</p>
 
 <h3 id="areas">Areas Where Facial Recognition Is Used</h2>
 <p>Facial Recognition systems have very wide range of usage area. Some of these areas can be listed as follows:
@@ -68,12 +68,14 @@ In our report we will be focusing on how to detect fatigue levels of the drivers
 <p>We have mentioned that facial recognition systems are used in many areas. These uses also give us many benefits. These can be listed as follows:
 <\p><\br>
 <p>
-    ● No need to physically contact a device for authentication-compared to other contact-based biometric authentication techniques such as fingerprint scanners, which may not work properly if there is dirt on a person’s hand.<br\>
-    ● Improved level of security.<br\>
-    ● Requires less processing compared to other biometric authentication techniques.<br\>
-    ● Easy to integrate with existing security features.<br\>
-    ● Accuracy of readings has improved over time.<br\>
-    ● Can be used to help automate authentication.[4]<br\>
+<lu>
+    <li>No need to physically contact a device for authentication-compared to other contact-based biometric authentication techniques such as fingerprint scanners, which may not work properly if there is dirt on a person’s hand.</li>
+    <li>Improved level of security.</li>
+    <li>Requires less processing compared to other biometric authentication techniques.</li>
+    <li>Easy to integrate with existing security features.</li>
+    <li>Accuracy of readings has improved over time.</li>
+    <li>Can be used to help automate authentication.[4]</li>
+</lu>
 <\p>
 
 <h3 id="algorithms">Some Examples of Face Recognition Algorithms</h2>
@@ -125,7 +127,47 @@ variation, these systems often fail to function effectively [11,12].
 <\p>
 <h2 id="references">References</h2>
 <p>
-<li>[1]<a href="https://www.researchgate.net/publication/319895202_An_Improved_Fatigue_Detection_System_Based_on_Behavioral_Characteristics_of_Driver">An Improved Fatigue Detection System Based on Behavioral Characteristics of Driver</a></li>
-<li>[2]<a href="https://www.sciencedirect.com/science/article/pii/S0030402615009523?via%3Dihub">https://www.sciencedirect.com/science/article/pii/S0030402615009523?via%3Dihub</a></li>
-<li>[3]<a href="https://us.norton.com/internetsecurity-iot-how-facial-recognition-software-works.html">https://us.norton.com/internetsecurity-iot-how-facial-recognition-software-works.html</a></li>
-<li>[4]<a href="https://searchenterpriseai.techtarget.com/definition/facial-recognition">https://searchenterpriseai.techtarget.com/definition/facial-recognition</a><\p></li>
+[1]<a href="https://www.researchgate.net/publication/319895202_An_Improved_Fatigue_Detection_System_Based_on_Behavioral_Characteristics_of_Driver">An Improved Fatigue Detection System Based on Behavioral Characteristics of Driver</a>
+<br>
+<br>
+[2]<a href="https://www.sciencedirect.com/science/article/pii/S0030402615009523?via%3Dihub">https://www.sciencedirect.com/science/article/pii/S0030402615009523?via%3Dihub</a>
+<br>
+<br>
+[3]<a href="https://us.norton.com/internetsecurity-iot-how-facial-recognition-software-works.html">https://us.norton.com/internetsecurity-iot-how-facial-recognition-software-works.html</a>
+<br>
+<br>
+[4]<a href="https://searchenterpriseai.techtarget.com/definition/facial-recognition">https://searchenterpriseai.techtarget.com/definition/facial-recognition</a>
+<br>
+<br>
+[5]Tunçer, O.; Güvenç, L.; Co¸skun, F. Vision based lane keeping assistance control triggered by a driver
+inattention monitor. In Proceedings of the International Conference on Systems Man and Cybernetics (SMC),
+Istanbul, Turkey, 10–13 October 2010.
+<br>
+<br>
+[6] Sayed, R.; Eskandarian, A. Unobtrusive drowsiness detection by neural network learning of driver steering.
+J. Automob. Eng. 2001, 215, 969–975. [CrossRef]
+Sensors 2017, 17, 1991 14 of 16.
+<br>
+<br>
+[7] Pomerleau, D. RALPH: Rapidly adapting lateral position handler. In Proceedings of the Intelligent Vehicles’
+Symposium, Detroit, MI, USA, 25–26 September 1995.
+<br>
+<br>
+[8] Thiffault, P.; Bergeron, J. Monotony of road environment and driver fatigue: A simulator study.
+Accid. Anal. Prev. 2003, 35, 381–391. [CrossRef]
+<br>
+<br>
+[9]Mbusa, “Attention Assist - Vehicle Safety
+Video — Mercedes-Benz.” [Online].<a href="https://www.mbusa.com/mercedes/technology/videos/detail/titlesafety/videoId-710835ab8d127410VgnVCM100000ccec1e35RCRD"> Available</a>
+<br>
+<br>
+[10]VolvoCars, “Volvo Cars Support.” [Online].<a href="https://support.volvocars.com/enCA/cars/Pages/owners-manual.aspx?mc=v526t8hbat&my=
+2016&sw=15w46&article=2212bb11e5e1c274c0a8015154096fb6">Available</a>
+<br>
+<br>
+[11] Vural, E. Video-based detection of driver fatigue. Ph.D. Thesis, Sabanci University, Istanbul, Turkey, 2009.
+<br>
+<br>
+[12] Khushaba, R.N.; Kodagoda, S.; Lal, S.; Dissanayake, G. Intelligent driver drowsiness detection system using
+Uncorrelated Fuzzy Locality Preserving Analysis. In Proceedings of the Intelligent Robots and Systems
+(IROS) Conference, San Francisco, CA, USA, 25–30 September 2011<\p>
