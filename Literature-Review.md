@@ -7,8 +7,8 @@
 3. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#fecerec">Face Recognition</a></li>
    3.1.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#whatis">What is Face Recognition?</a><br/>
    3.2.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#areas"> Areas Where Facial Recognition Is Used</a><br/> 
-   3.3.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#areas">Facial Recognition Used Areas</a><br/>
-   3.4.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#benefits">Benefits of Facial Recognition Systems</a><br/>
+   3.5.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#benefits">Benefits of Facial Recognition Systems</a><br/>
+3.5.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#algorithms">Some Examples of Face Recognition Algorithms</a><br/>
 4. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#fatig">How to Detect Fatigue Symptoms</a></li>
 5. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#references">References</a></li>
 
@@ -32,7 +32,7 @@ Rapid increase of vehicles in traffic cause increase of accidents that take plac
 <\p>
 
 <p>
-There are some already made fatigue detection systems based on lane position, steering wheel movements, pedal use and brain signals (by using sensor attached to skin). They are for analyzing behavior of the driver on the road. Our system will use another type of fatigue detection system that is based on face recognition which depends on analyzing the gestures of the driver. It is for detecting symptoms listed below;
+There are some already made fatigue detection systems based on lane position, steering wheel movements, pedal use and brain signals (by using sensor attached to skin). They are for analyzing behavior of the driver on the road.Also another type of fatigue detection system that is based on face recognition which depends on analyzing the gestures of the driver. It is for detecting symptoms listed below;
 <\p>
 
 * blinking frequency
