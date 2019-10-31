@@ -10,6 +10,8 @@
    3.5.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#benefits">Benefits of Facial Recognition Systems</a><br/>
 3.5.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#algorithms">Some Examples of Face Recognition Algorithms</a><br/>
 4. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#fatig">How to Detect Fatigue Symptoms</a></li>
+ 4.1.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#fatigdriver">Detecting the symptoms of fatigue with Driver Behavioral Measures</a></li>
+ 4.2.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#fatigcar">Detecting the symptoms of fatigue with Driver Vehicle-Based Measures</a></li>
 5. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#references">References</a></li>
 
 
@@ -99,7 +101,8 @@ Procedural Content Generation (PCG) is the automation of media production. This 
 LBG was proposed in 1980. Its original name was Generalized Lloyd Algorithm (GLA) because it extended the Lloyd's technique  from mono- to kdimensional cases.The name LBG comes from the initials of its authors: Linde, Buzo and Gray. It is an algorithm that at every iteration, generates a quantizer whose MQE is less than or equal to the previous one.
 This is obtained by a process where the two main necessary conditions for a quantizer to be optimum are alternatively obtained. These two conditions are the Nearest Neighbor Condition (NNC) and the Centroid Condition (CC).
 <\p>
-<h2 id="fatig">How to Detect Fatigue Symptoms</h3>
+<h2 id="fatig">How to Detect Fatigue Symptoms</h2>
+<h3 id="fatigdriver">Detecting the symptoms of fatigue with Driver Behavioral Measures</h3>
 <p>Fatigue is a term used to describe an overall feeling of lack of energy. Fatigue is also known as tiredness, reduced energy, physical or mental exhaustion, or lack of motivation. Causes of fatigue can be psychological, physiological, and physical.There some warning signs that seen on fatigued person.
 <\p>
 
@@ -113,9 +116,14 @@ This is obtained by a process where the two main necessary conditions for a quan
 * Exhaustion, even after sleeping
 * Irritability
 * Nervousness, anxiety, or impatience
- 
 
-<h2 id="references">References</h3>
+<h3 id="fatigcar">Detecting the symptoms of fatigue with Vehicle-Based Measures</h3> 
+<p>
+Other than drivers apperance we can measure the fatigue based on the driving performance which forms on the way they control the vehicle.These measures include steering wheel movement(SWM), speed variability and standard deviation of lateral position [5-8].Car manufacturers such as Mercedes (MERCEDES Attention Assist™) [9] and Volvo (Driver Alert Control) [10] use this technique to evaluate driver drowsiness.
+These symptoms usually occur during the later stage of fatigue.Furthermore, these measures are highly dependent upon road geometry and are effective in a limited range of conditions. When exposed to real environments with substantial
+variation, these systems often fail to function effectively [11,12].
+<\p>
+<h2 id="references">References</h2>
 <p>
 <li>[1]<a href="https://www.researchgate.net/publication/319895202_An_Improved_Fatigue_Detection_System_Based_on_Behavioral_Characteristics_of_Driver">An Improved Fatigue Detection System Based on Behavioral Characteristics of Driver</a></li>
 <li>[2]<a href="https://www.sciencedirect.com/science/article/pii/S0030402615009523?via%3Dihub">https://www.sciencedirect.com/science/article/pii/S0030402615009523?via%3Dihub</a></li>
