@@ -95,7 +95,7 @@
 <p></p>
 <h2 id="req">4. External Interface Requirements</h2>
 <h3 id="int">User Interfaces</h3>
-<p>.Front-end software: Visual Studio C/C++
+<p>.Front-end software: Visual Studio C/C++</b>
    .Back-end software:  OpenCV, SQL
 <h4>What is OpenCV ?</h4>
 	OpenCV (Open Source Computer Vision Library) is an open source computer vision and machine learning software library. OpenCV was built to provide a common infrastructure for computer vision applications and to accelerate the use of machine perception in the commercial products. Being a BSD-licensed product, OpenCV makes it easy for businesses to utilize and modify the code. 
