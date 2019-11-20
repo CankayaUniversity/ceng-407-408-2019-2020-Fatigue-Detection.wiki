@@ -54,7 +54,7 @@ serious since the sleepy user doesn't have a quick enough reaction time. Therefo
 for a system to measure the fatigue level of the user and alert him when he/she feels drowsy to
 avoid accidents. The aim of our project is to detect the user 's face and observe the change in facial
 characteristics to prevent any accidents caused by fatigue driving. The features described below are
-used to monitor the level of fatigue. One of the most important features is that it warns drivers that
+used to monitor the level of fatigue. One of the most important features is that it warns users that
 they need to take an early break. 
 </p>
 <h3 id="scope">Scope of Project</h3>
