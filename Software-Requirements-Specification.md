@@ -98,7 +98,7 @@
 <p><h5>.Front-end software:</h5> Visual Studio C/C++
    <h5>.Back-end software:</h5>  OpenCV, SQL
 <h4>What is OpenCV ?</h4>
-	OpenCV (Open Source Computer Vision Library) is an open source computer vision and machine learning software library. OpenCV was built to provide a common infrastructure for computer vision applications and to accelerate the use of machine perception in the commercial products. Being a BSD-licensed product, OpenCV makes it easy for businesses to utilize and modify the code. 
+	OpenCV is an open source computer vision and machine learning software library. OpenCV was built to provide a common infrastructure for computer vision applications and to accelerate the use of machine perception in the commercial products. Being a BSD-licensed product, OpenCV makes it easy for businesses to utilize and modify the code. 
 	OpenCV works in harmony with C++. OpenCV contains a lot of beneficial library for our fatigue detection systems for example face recognition, human marking, ribbon tracking. We can handle these issues with OpenCV.
 
 </p>
