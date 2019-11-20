@@ -89,7 +89,13 @@ and methods.
 </tbody>
 </table>
 <h3 id="overview">Overview of Document</h3>
-<p></p>
+<p>This document has five main parts. The first part, “Introduction” explains the main purpose, scope,
+glossary, references of this project. The second part, “Overall Description” shows the product
+perspective. In the third part, “System features” shows functional requirements. In the fourth part,
+“External Interface Requirements” shows user interfaces(which is not needed in our case), hardware
+interfaces, software interfaces, and communications interfaces. In the fifth part, “Nonfunctional
+Requirements” includes safety requirements, performance requirements, security requirements, and
+software quality attributes.</p>
 
 <h2 id="overall">2. Overall Description</h2>
 <h3 id="perspective">Product Perspective</h3>
