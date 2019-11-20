@@ -61,13 +61,13 @@ they need to take an early break.
 <p>At the beginning of the project, we aimed to minimize traffic accidents. We know that fatigue has a
 major impact on the occurrence of accidents. In order to prevent these accidents, we aimed to
 create a project that stimulates fatigue to a certain level.
-We will thoroughly examine the differences in the drivers face and eyes constantly and, we will
+<p>We will thoroughly examine the differences in the drivers face and eyes constantly and, we will
 consider road lanes too. The researches show that the proximity of the driver to the lanes on the
 road is an important factor. Deviations will have a great effect on fatigue warnings. Because as the
-fatigue level of the drivers increases, their attention and concentration on the road will decrease.
-We will develop our project by adding new ideas parallel to our consultant considering face, eye and
+fatigue level of the drivers increases, their attention and concentration on the road will decrease.</p>
+<p>We will develop our project by adding new ideas parallel to our consultant considering face, eye and
 road control. Our document research and previously developed projects will help us to use new ideas
-and methods.
+and methods.</p>
 </p>
 <h3 id="glossary">Glossary</h3>
 <table>
