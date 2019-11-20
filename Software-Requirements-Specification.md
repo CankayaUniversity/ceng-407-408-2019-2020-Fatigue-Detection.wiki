@@ -20,7 +20,7 @@
 <li><a href="#assump">Assumptions</a></li>
 </ul>
 </p>
-<h3><a href="#req">3. System Features</a></h3>
+<h3><a href="#feat">3. System Features</a></h3>
 <p>
 <ul>
 <li><a href="#funct">Functional Requirements</a></li>
@@ -35,7 +35,7 @@
 <li><a href="#commn">Communications Interfaces</a></li>
 </ul>
 </p>
-<h3><a href="#req">5. Nonfunctional Requirements</a></h3>
+<h3><a href="#nonf">5. Nonfunctional Requirements</a></h3>
 <p>
 <ul>
 <li><a href="#perf">Performance Requirements</a></li>
@@ -44,3 +44,71 @@
 <li><a href="#quality">Software Quality Atttributes</a></li>
 </ul>
 </p>
+
+<h2 id="intro">1. Introduction</h2>
+<h3 id="purpose">Purpose</h3>
+<p></p>
+<h3 id="scope">Scope of Project</h3>
+<p></p>
+<h3 id="glossary">Glossary</h3>
+<table>
+<thead>
+<tr>
+<th>Term</th>
+<th>Definition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>User</td>
+<td>The driver.</td>
+</tr>
+<tr>
+<td>UI</td>
+<td>User interface.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="overview">Overview of Document</h3>
+<p></p>
+
+<h2 id="overall">2. Overall Description</h2>
+<h3 id="perspective">Product Perspective</h3>
+<p>The fatigue detection system will be used for drivers. The system will process the images of driver and generate a result based on both driver behavioral measures and vehicle-based measures. Driver behavioral measures can be tired and closing eyes, constant yawning, trouble to concentrate etc. Vehicle based measures can be unsafe lane change. Using these measurements, the system will produce a result and according to that result the system will alert the driver if s/he needs to take a break or not. </p>
+<h3 id="feature">Product Features</h3>
+<p>The fatigue detection system will constantly measure behaviors that we have mentioned above. The system will measure any data that can lead to increased fatigue level. According to these results the system alerts the driver. </p>
+<h3 id="charact">User Characteristics</h3>
+<p>The user does not need any skill or knowledge to use this fatigue detection system. The system constantly measures the behaviors that we have mentioned, and it automatically alerts the user if necessary. The system cannot be activated or deactivated manually it always runs.</p>
+<h3 id="env">Operating Environment</h3>
+<p><b>Data set:</b> To training and testing our system, we will need huge amount of data.</p>
+<p><b>Libraries:</b> OpenCV</p>
+<p><b>Platform:</b> Visual Studio/C++</p>
+<p><b>Related Computer Science Fields:</b> Machine learning, image processing, deep learning<p>
+
+<h3 id="const">Design and Implementation Constraints</h3>
+<p>In this fatigue detection system, we need two cameras. First one is for tracking the driver behavior and second one is for lane tracking. </p>
+<h3 id="assump">Assumptions</h3>
+<p></p>
+
+<h2 id="feat">3. System Features</h2>
+<h3 id="funct">Functional Requirements</h3>
+<p></p>
+<h2 id="req">4. External Interface Requirements</h2>
+<h3 id="int">User Interfaces</h3>
+<p></p>
+<h3 id="hardv">Hardware Interfaces</h3>
+<p></p>
+<h3 id="soft">Software Interfaces</h3>
+<p></p>
+<h3 id="commn">Communications Interfaces</h3>
+<p></p>
+
+<h2 id="nonf">5. Nonfunctional Requirements</h2>
+<h3 id="perf">Performance Requirements</h3>
+<p></p>
+<h3 id="safety">Safety Requirements</h3>
+<p></p>
+<h3 id="sec">Security Requirements</h3>
+<p></p>
+<h3 id="quality">Software Quality Atttributes</h3>
+<p></p>
