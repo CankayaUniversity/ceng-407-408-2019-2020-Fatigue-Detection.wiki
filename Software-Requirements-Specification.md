@@ -147,10 +147,22 @@ To implement the project we have chosen visual studio/C++ language for its more 
 
 <h2 id="nonf">5. Nonfunctional Requirements</h2>
 <h3 id="perf">Performance Requirements</h3>
-<p></p>
+<p>The steps given below are to perform the implementation of the fatigue detection system.</p>
+<h4>NORMALIZATION:</h4>
+<p>The basic objective of normalization is to reduce redundancy which means that information is to be stored only once. Storing information several times leads to wastage of storage space and an increase in the total size of the data stored. If a database is not properly designed it can give rise to modification anomalies. Modification anomalies arise when data is added to, changed or deleted from a database table. Similarly, in traditional databases as well as improperly designed relational databases, data redundancy can be a problem. These can be eliminated by normalizing a database. Normalization is the process of breaking down a table into smaller tables. So that each table deals with a single theme. There are three different kinds of modifications of anomalies and formulated the first, second and third normal forms (1NF, 2NF, 3NF) is considered sufficient for most practical purposes. It should be considered only after a thorough analysis and complete understanding of its implications. The necessity of such a process can be discussed in the future.</p>
 <h3 id="safety">Safety Requirements</h3>
-<p></p>
+<p>Functional safety is the correct operation of the system in response to its inputs. When functional safety has been met, that system has eliminated all unacceptable risks and create no threat of injury to occupants. This means such a failure in our system can be fatal.
+In our system data is too valuable to lose so we need to provide reliable data storage to ensure data integrity and effectiveness so that the data will not abort the system that has been damaged or lost. The most common way to provide the reliability of data is to create the memory image, in different physical hardware for data backup, update data in the different image on the need of update. But there are two defects in this way, you first need to double the storage capacity(which is quite costly), followed by the writing of data loss need more time.
+</p>
 <h3 id="sec">Security Requirements</h3>
-<p></p>
+<p>The security can be customized to the needs of the device. </p>
 <h3 id="quality">Software Quality Atttributes</h3>
-<p></p>
+<p>
+
+* AVAILABILITY: The system should be available to the user whenever the car is running.
+* ACCURACY 
+* FUNCTIONALITY
+* PORTABILITY: The system is based on image processing; therefore, external factors should be considered.
+* MAINTAINABILITY
+* USABILITY: The system should detect and alarm a fatigued user.
+</p>
