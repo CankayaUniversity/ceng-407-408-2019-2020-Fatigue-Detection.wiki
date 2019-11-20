@@ -7,6 +7,7 @@
 <li><a href="#scope">Scope of Project</a></li>
 <li><a href="#glossary">Glossary</a></li>
 <li><a href="#overview">Overview of Document</a></li>
+<li><a href="#ref">References</a></li>
 </ul>
 </p>
 <h3><a href="#overall">2. Overall Description</a></h3>
@@ -17,7 +18,6 @@
 <li><a href="#charact">User Characteristics</a></li>
 <li><a href="#env">Operating Environment</a></li>
 <li><a href="#const">Design and Implementation Constraints</a></li>
-<li><a href="#assump">Assumptions</a></li>
 </ul>
 </p>
 <h3><a href="#feat">3. System Features</a></h3>
@@ -48,23 +48,23 @@
 <h2 id="intro">1. Introduction</h2>
 <h3 id="purpose">Purpose</h3>
 <p>This document is a software requirement specification for a fatigue detection system that we will
-work on.In recent years, road accidents have increased significantly. One of the major reasons for these
-accidents, as reported is user fatigue. Accidents involving sleepy users tend to be particularly
-serious since the sleepy user doesn't have a quick enough reaction time. Therefore, there is a need
-for a system to measure the fatigue level of the user and alert him when he/she feels drowsy to
+work on. In recent years, road accidents have increased significantly. One of the major reasons for these
+accidents, as reported is user fatigue. Accidents involving sleepy drivers tend to be particularly
+serious since the sleepy driver doesn't have a quick enough reaction time. Therefore, there is a need
+for a system to measure the fatigue level of the driver and alert him when he/she feels drowsy to
 avoid accidents. The aim of our project is to detect the user 's face and observe the change in facial
 characteristics to prevent any accidents caused by fatigue driving. The features described below are
-used to monitor the level of fatigue. One of the most important features is that it warns users that
-they need to take an early break. 
+used to monitor the level of fatigue. One of the most important features is that it warns driversthat
+they need to take an early break. [1]
 </p>
 <h3 id="scope">Scope of Project</h3>
 <p>At the beginning of the project, we aimed to minimize traffic accidents. We know that fatigue has a
 major impact on the occurrence of accidents. In order to prevent these accidents, we aimed to
-create a project that stimulates fatigue to a certain level.
+create a system that stimulates fatigue to a certain level.
 <p>We will thoroughly examine the differences in the users face and eyes constantly and, we will
 consider road lanes too. The researches show that the proximity of the user to the lanes on the
 road is an important factor. Deviations will have a great effect on fatigue warnings. Because as the
-fatigue level of the users increases, their attention and concentration on the road will decrease.</p>
+fatigue level of the users' increases, their attention and concentration on the road will decrease.</p>
 <p>We will develop our project by adding new ideas parallel to our consultant considering face, eye and
 road control. Our document research and previously developed projects will help us to use new ideas
 and methods.</p>
@@ -86,24 +86,35 @@ and methods.</p>
 <td>UI</td>
 <td>User interface.</td>
 </tr>
+<tr>
+<td>OpenCV</td>
+<td>Open Source Computer Vision Library</td>
+</tr>
 </tbody>
 </table>
+
+<h3 id="ref">References</h3>
+[1]<a href="https://www.researchgate.net/publication/319895202_An_Improved_Fatigue_Detection_System_Based_on_Behavioral_Characteristics_of_Driver" rel="nofollow">An Improved Fatigue Detection System Based on Behavioral Characteristics of Driver</a>
+<br>
+<br>
+<a href="http://cengproject.cankaya.edu.tr/wp-content/uploads/sites/10/2017/10/SRS_Simulacrum_2ndEd.pdf">http://cengproject.cankaya.edu.tr/wp-content/uploads/sites/10/2017/10/SRS_Simulacrum_2ndEd.pdf</a>
+
 <h3 id="overview">Overview of Document</h3>
 <p>This document has five main parts. The first part, “Introduction” explains the main purpose, scope,
 glossary, references of this project. The second part, “Overall Description” shows the product
 perspective. In the third part, “System features” shows functional requirements. In the fourth part,
-“External Interface Requirements” shows user interfaces(which is not needed in our case), hardware
+“External Interface Requirements” shows user interfaces (which is not needed in our case), hardware
 interfaces, software interfaces, and communications interfaces. In the fifth part, “Nonfunctional
 Requirements” includes safety requirements, performance requirements, security requirements, and
 software quality attributes.</p>
 
 <h2 id="overall">2. Overall Description</h2>
 <h3 id="perspective">Product Perspective</h3>
-<p>The fatigue detection system will be used for drivers. The system will process the images of driver and generate a result based on both driver behavioral measures and vehicle-based measures. Driver behavioral measures can be tired and closing eyes, constant yawning, trouble to concentrate etc. Vehicle based measures can be unsafe lane change. Using these measurements, the system will produce a result and according to that result the system will alert the driver if s/he needs to take a break or not. </p>
+<p>The fatigue detection system will process the images of user and generate a result based on both driver behavioral measures and vehicle-based measures. Driver behavioral measures can be tired and closing eyes, constant yawning, trouble to concentrate etc. Vehicle based measures can be unsafe lane change. Using these measurements, the system will produce a result and according to that result the system will alert the user if s/he needs to take a break or not. </p>
 <h3 id="feature">Product Features</h3>
-<p>The fatigue detection system will constantly measure behaviors that we have mentioned above. The system will measure any data that can lead to increased fatigue level. According to these results the system alerts the driver. </p>
+<p>The fatigue detection system will constantly measure behaviors that we have mentioned above. The system will measure any data that can lead to increased fatigue level. According to these results the system alerts the user. </p>
 <h3 id="charact">User Characteristics</h3>
-<p>The user does not need any skill or knowledge to use this fatigue detection system. The system constantly measures the behaviors that we have mentioned, and it automatically alerts the user if necessary. The system cannot be activated or deactivated manually it always runs.</p>
+<p>The user does not need any skill or knowledge to use the fatigue detection system. The system constantly measures the behaviors that we have mentioned, and it automatically alerts the user if necessary. The system cannot be activated or deactivated manually, it runs as the engine of the car runs.</p>
 <h3 id="env">Operating Environment</h3>
 <p><b>Data set:</b> To training and testing our system, we will need huge amount of data.</p>
 <p><b>Libraries:</b> OpenCV</p>
@@ -111,39 +122,36 @@ software quality attributes.</p>
 <p><b>Related Computer Science Fields:</b> Machine learning, image processing, deep learning<p>
 
 <h3 id="const">Design and Implementation Constraints</h3>
-<p>In this fatigue detection system, we need two cameras. First one is for tracking the driver behavior and second one is for lane tracking. </p>
-<h3 id="assump">Assumptions</h3>
-<p></p>
+<p>In this fatigue detection system, we need two cameras. First one is for tracking the userbehavior and second one is for lane tracking. </p>
 
 <h2 id="feat">3. System Features</h2>
 <h3 id="funct">Functional Requirements</h3>
-<p></p>
+<p>The system will run when the user starts the car. If the face detection camera can recognize users’ face, the system will process the images and it will compare the results as time goes by. Since there are two cameras, the system will interact with both and the system will combine the data that obtained from both cameras. If multiple symptoms occur, the system will give alert to the user after the analyze of the symptoms. However, only one of the symptoms occurs the system will decide whether that symptom is important or not. According to these results the system will determine fatigue level and it may give alert if the symptom is important.</p>
 <h2 id="req">4. External Interface Requirements</h2>
 <h3 id="int">User Interfaces</h3>
 <p><h5>.Front-end software:</h5> Visual Studio C/C++
-   <h5>.Back-end software:</h5>  OpenCV, SQL
+   <h5>.Back-end software:</h5>  OpenCV
 <h4>What is OpenCV ?</h4>
 	OpenCV is an open source computer vision and machine learning software library. OpenCV was built to provide a common infrastructure for computer vision applications and to accelerate the use of machine perception in the commercial products. Being a BSD-licensed product, OpenCV makes it easy for businesses to utilize and modify the code. 
-	OpenCV works in harmony with C++. OpenCV contains a lot of beneficial library for our fatigue detection systems for example face recognition, human marking, ribbon tracking. We can handle these issues with OpenCV.
-
+	OpenCV works in harmony with C++. OpenCV contains a lot of beneficial library for our fatigue detection systems for example face recognition, human marking, ribbon tracking.
 </p>
 <h3 id="hardv">Hardware Interfaces</h3>
-<p>            <h4>.Windows</h4>
-We will develop our project on Windows but it will not work on the operating system. Our system will be embedded system. 
-             <h4>.Embedded system</h4>
+<p><h4>Windows</h4>
+We will train the fatigue detection system on Windows but it will not work on operating system. Our system will be embedded.
+             <h4>Embedded system</h4>
 Embedded system is an integrated system that is formed by electronic hardware and software which makes it smart by taking part in any system. The biggest difference of this software’s is that they perform a single task and interact indirectly with the user.
 </p>
 <h3 id="soft">Software Interfaces</h3>
-<p><h4>-Windows</h4>
+<p><h4>Windows</h4>
 We have chosen Windows operating system for its best support and user-friendliness.
 <h4>-Database</h4>
 	We need to save users face expressions, ribbon tracking and user’s general behavior for compare our data set and decide to user’s fatigue of user.
 
-<h4>-Visual Studio C++</h4>
-To implement the project we have chosen visual studio/C++ language for its more interactive support
+<h4>Visual Studio C++</h4>
+To develop the fatigue detection system we have decided to use Visual Studio/C++ for its more interactive support.
 </p>
 <h3 id="commn">Communications Interfaces</h3>
-<p>This project should support all electric and semi-autonomous vehicle and our software has to be easy to read and fast for vehicle system because vehicle systems are not advanced enough for decode huge data in the same time this system warn people who drive vehicle. After all these calculations the system should warn user clearly. Our system’s UI should be more clear and understandable for user.</p>
+<p>This fatigue detection system should support all semi-autonomous vehicle. The system will make computations and give alert through the vehicles operating system and reflect the alert on the screen of the vehicle.</p>
 
 <h2 id="nonf">5. Nonfunctional Requirements</h2>
 <h3 id="perf">Performance Requirements</h3>
@@ -156,7 +164,7 @@ In our system data is too valuable to lose so we need to provide reliable data s
 </p>
 <h3 id="sec">Security Requirements</h3>
 <p>The security can be customized to the needs of the device. </p>
-<h3 id="quality">Software Quality Atttributes</h3>
+<h3 id="quality">Software Quality Attributes</h3>
 <p>
 
 * AVAILABILITY: The system should be available to the user whenever the car is running.
