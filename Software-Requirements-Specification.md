@@ -95,13 +95,30 @@
 <p></p>
 <h2 id="req">4. External Interface Requirements</h2>
 <h3 id="int">User Interfaces</h3>
-<p></p>
+<p>.Front-end software: Visual Studio C/C++
+   .Back-end software:  OpenCV, SQL
+<h4>What is OpenCV ?</h4>
+	OpenCV (Open Source Computer Vision Library) is an open source computer vision and machine learning software library. OpenCV was built to provide a common infrastructure for computer vision applications and to accelerate the use of machine perception in the commercial products. Being a BSD-licensed product, OpenCV makes it easy for businesses to utilize and modify the code. 
+	OpenCV works in harmony with C++. OpenCV contains a lot of beneficial library for our fatigue detection systems for example face recognition, human marking, ribbon tracking. We can handle these issues with OpenCV.
+
+</p>
 <h3 id="hardv">Hardware Interfaces</h3>
-<p></p>
+<p>            <h4>.Windows</h4>
+We will develop our project on Windows but it will not work on the operating system. Our system will be embedded system. 
+             <h4>.Embedded system</h4>
+Embedded system is an integrated system that is formed by electronic hardware and software which makes it smart by taking part in any system. The biggest difference of this software’s is that they perform a single task and interact indirectly with the user.
+</p>
 <h3 id="soft">Software Interfaces</h3>
-<p></p>
+<p><h4>-Windows</h4>
+We have chosen Windows operating system for its best support and user-friendliness.
+<h4>-Database</h4>
+	We need to save users face expressions, ribbon tracking and user’s general behavior for compare our data set and decide to user’s fatigue of user.
+
+<h4>-Visual Studio C++</h4>
+To implement the project we have chosen visual studio/C++ language for its more interactive support
+</p>
 <h3 id="commn">Communications Interfaces</h3>
-<p></p>
+<p>This project should support all electric and semi-autonomous vehicle and our software has to be easy to read and fast for vehicle system because vehicle systems are not advanced enough for decode huge data in the same time this system warn people who drive vehicle. After all these calculations the system should warn user clearly. Our system’s UI should be more clear and understandable for user.</p>
 
 <h2 id="nonf">5. Nonfunctional Requirements</h2>
 <h3 id="perf">Performance Requirements</h3>
