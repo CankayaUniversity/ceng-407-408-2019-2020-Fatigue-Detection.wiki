@@ -90,6 +90,10 @@ and methods.</p>
 <td>OpenCV</td>
 <td>Open Source Computer Vision Library</td>
 </tr>
+<tr>
+<td>BSD</td>
+<td>Berkeley Software Distribution</td>
+</tr>
 </tbody>
 </table>
 
