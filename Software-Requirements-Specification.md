@@ -140,14 +140,14 @@ software quality attributes.</p>
 	OpenCV works in harmony with C++. OpenCV contains a lot of beneficial library for our fatigue detection systems for example face recognition, human marking, ribbon tracking.
 </p>
 <h3 id="hardv">Hardware Interfaces</h3>
-<p><h4>Windows</h4>
-We will train the fatigue detection system on Windows but it will not work on operating system. Our system will be embedded.
+<p>
+
              <h4>Embedded system</h4>
 Embedded system is an integrated system that is formed by electronic hardware and software which makes it smart by taking part in any system. The biggest difference of this software’s is that they perform a single task and interact indirectly with the user.
 </p>
 <h3 id="soft">Software Interfaces</h3>
 <p><h4>Windows</h4>
-We have chosen Windows operating system for its best support and user-friendliness.
+We will train the fatigue detection system on Windows but it will not work on operating system. Our system will be embedded.We have chosen Windows operating system for its best support and user-friendliness.
 <h4>-Database</h4>
 	We need to save users face expressions, ribbon tracking and user’s general behavior for compare our data set and decide to user’s fatigue of user.
 
@@ -170,11 +170,7 @@ In our system data is too valuable to lose so we need to provide reliable data s
 <p>The security can be customized to the needs of the device. </p>
 <h3 id="quality">Software Quality Attributes</h3>
 <p>
-
-* AVAILABILITY: The system should be available to the user whenever the car is running.
 * ACCURACY 
 * FUNCTIONALITY
 * PORTABILITY: The system is based on image processing; therefore, external factors should be considered.
-* MAINTAINABILITY
-* USABILITY: The system should detect and alarm a fatigued user.
 </p>
