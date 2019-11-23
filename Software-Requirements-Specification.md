@@ -141,15 +141,15 @@ software quality attributes.</p>
 </p>
 <h3 id="hardv">Hardware Interfaces</h3>
 <p>
-
-             <h4>Embedded system</h4>
+<h4>Embedded system</h4>
 Embedded system is an integrated system that is formed by electronic hardware and software which makes it smart by taking part in any system. The biggest difference of this software’s is that they perform a single task and interact indirectly with the user.
 </p>
 <h3 id="soft">Software Interfaces</h3>
-<p><h4>Windows</h4>
+<p>
+<h4>Windows</h4>
 We will train the fatigue detection system on Windows but it will not work on operating system. Our system will be embedded.We have chosen Windows operating system for its best support and user-friendliness.
-<h4>-Database</h4>
-	We need to save users face expressions, ribbon tracking and user’s general behavior for compare our data set and decide to user’s fatigue of user.
+<h4>Database</h4>
+We need to save users face expressions, ribbon tracking and user’s general behavior for compare our data set and decide to user’s fatigue of user.
 
 <h4>Visual Studio C++</h4>
 To develop the fatigue detection system we have decided to use Visual Studio/C++ for its more interactive support.
