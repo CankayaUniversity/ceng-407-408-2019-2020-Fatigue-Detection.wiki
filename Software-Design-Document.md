@@ -17,6 +17,7 @@
 
 <h3><a href="#arch">3. System Architecture</a></h3>
 <ul>
+<li><a href="#dm">Data Management</a></li>
 <li><a href="#map">Hardware/software mapping</a></li>
 <li><a href="#ac">Access control and security</a></li>
 </ul>
@@ -64,5 +65,6 @@
 <h3 id="AD">Activity Diagram</h3>
 <img src="https://user-images.githubusercontent.com/48918029/70712657-52cdb680-1cf5-11ea-8b9d-2eb3ad430989.png" alt="">
 <h2 id="arch">3. System Architecture</h2>
+<h3 id="dm">Data Management</h3>
 <h3 id="map">Hardware/software mapping</h3>
 <h3 id="ac">Access control and security</h3>
