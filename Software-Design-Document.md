@@ -60,8 +60,9 @@
 <h2 id="designn">2. Architecture Design</h2>
 <h3 id="SDA">Simulation Design Approach</h3>
 <h3 id="UCD">Use Case Diagram</h3>
+<img src="https://user-images.githubusercontent.com/48918029/70712653-4f3a2f80-1cf5-11ea-9b8c-7ebd38c6133c.png" alt="">
 <h3 id="AD">Activity Diagram</h3>
-
+<img src="https://user-images.githubusercontent.com/48918029/70712657-52cdb680-1cf5-11ea-8b9d-2eb3ad430989.png" alt="">
 <h2 id="arch">3. System Architecture</h2>
 <h3 id="map">Hardware/software mapping</h3>
 <h3 id="ac">Access control and security</h3>
