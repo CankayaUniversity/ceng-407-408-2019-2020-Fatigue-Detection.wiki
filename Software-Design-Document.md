@@ -39,24 +39,12 @@
 <td>User</td>
 <td>The driver.</td>
 </tr>
-<tr>
-<td>UI</td>
-<td>User interface.</td>
-</tr>
-<tr>
-<td>OpenCV</td>
-<td>Open Source Computer Vision Library</td>
-</tr>
-<tr>
-<td>BSD</td>
-<td>Berkeley Software Distribution</td>
-</tr>
 </tbody>
 </table>
 <h3 id="ref">References</h3>
 <a href="http://cengproject.cankaya.edu.tr/wp-content/uploads/sites/10/2017/12/SDD-ieee-1016-2009.pdf">http://cengproject.cankaya.edu.tr/wp-content/uploads/sites/10/2017/12/SDD-ieee-1016-2009.pdf</a>
 <h3 id="over">Overview</h3>
-<p></p>
+<p>This document contains ‘Architecture Design’ and ‘System Architecture’ topics. ‘Architecture Design’ contains ‘Simulation Design Approach’, ‘Use Case Diagram’ and ‘Activity Diagram’ subheadings and ‘System Architecture’ contains ‘Data Management’, ‘Hardware/Software Mapping’ and ‘Access Control and Security’ subheadings.</p>
 
 <h2 id="designn">2. Architecture Design</h2>
 <h3 id="SDA">Simulation Design Approach</h3>
