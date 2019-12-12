@@ -43,16 +43,32 @@
 </table>
 <h3 id="ref">References</h3>
 <a href="http://cengproject.cankaya.edu.tr/wp-content/uploads/sites/10/2017/12/SDD-ieee-1016-2009.pdf">http://cengproject.cankaya.edu.tr/wp-content/uploads/sites/10/2017/12/SDD-ieee-1016-2009.pdf</a>
+<p>[1] H. Lei, F. Ganjeizadeh, P. Jayachandran and P. Ozcan, "A statistical analysis of the
+effects of Scrum and Kanban on software development projects", 2016.</p>
 <h3 id="over">Overview</h3>
 <p>This document contains ‘Architecture Design’ and ‘System Architecture’ topics. ‘Architecture Design’ contains ‘Simulation Design Approach’, ‘Use Case Diagram’ and ‘Activity Diagram’ subheadings and ‘System Architecture’ contains ‘Data Management’, ‘Hardware/Software Mapping’ and ‘Access Control and Security’ subheadings.</p>
 
 <h2 id="designn">2. Architecture Design</h2>
 <h3 id="SDA">Simulation Design Approach</h3>
+<p>While developing this system, we used Scrum. Scrum is incremental and iterative. In scrum, main work is divided
+into sprints which should be completed within a certain period of time which could be 30 days
+on average. Iteration length of every sprint must be equal, because scrum is an agile
+development methodology. Every Sprint includes tasks which has own story points and risk
+points. Development team should have a daily meeting every morning which should be
+maximum 15 minutes. Scrum has three main roles which are product owner, scrum master and
+development team. Product owner is the person who delivers the requirements, scrum master is
+the person who manages the development team. Development team is the group of developers
+who work on the project according to schedule. There are some advantages of Scrum. First
+advantage is that it is easier to cope with changes because of short sprints and constant feedback.
+Another advantage is problems can be handled swiftly due to morning meetings. Also, it makes
+it possible to create quality products in scheduled time. [1] Our work plan Was designed according to this guide. We split the necessary tasks into 4 sprints.</p>
 <h3 id="UCD">Use Case Diagram</h3>
 <img src="https://user-images.githubusercontent.com/48918029/70712653-4f3a2f80-1cf5-11ea-9b8c-7ebd38c6133c.png" alt="">
 <h3 id="AD">Activity Diagram</h3>
 <img src="https://user-images.githubusercontent.com/48918029/70712657-52cdb680-1cf5-11ea-8b9d-2eb3ad430989.png" alt="">
 <h2 id="arch">3. System Architecture</h2>
 <h3 id="dm">Data Management</h3>
+<p>This fatigue detection system will work on a computer. Due to this, the data that we obtained from users' driving session will be stored in the computer.</p>
 <h3 id="map">Hardware/software mapping</h3>
 <h3 id="ac">Access control and security</h3>
+<p>In this system, when the driver starts to drive, the system starts to receive input. We store the data and only the computer uses the data we obtain while the driver is driving. Therefore, no security problems will be encountered.</p>
