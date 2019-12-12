@@ -8,10 +8,60 @@
 <li><a href="#over">Overview</a></li>
 </ul>
 
-<h3><a href="#system">2. System Overview</a></h3>
+<h3><a href="#designn">2. Architecture Design</a></h3>
+<ul>
+<li><a href="#SDA">Simulation Design Approach</a></li>
+<li><a href="#UCD">Use Case Diagram</a></li>
+<li><a href="#AD">Activity Diagram</a></li>
+</ul>
 
 <h3><a href="#arch">3. System Architecture</a></h3>
 <ul>
 <li><a href="#map">Hardware/software mapping</a></li>
 <li><a href="#ac">Access control and security</a></li>
 </ul>
+
+<h2 id="intro">1. Introduction</h2>
+<h3 id="purpose">Purpose</h3>
+<p>The purpose of this document is to describe the implementation of the Fatigue Detection System. The Fatigue Detection System is designed for drivers' to detect their fatigue level.</p>
+<h3 id="goal">Design Goals</h3><p>In recent years, road accidents have increased significantly. Accidents involving sleepy drivers tend to be particularly serious since the sleepy driver does not have a quick enough reaction time. Therefore, there is a need for a system to measure the fatigue level of driver. Afterwards, according to these measurements, the system alerts the driver when he/she feels drowsy to avoid accidents. The aim of our project is to detect the users' face and observe the change in facial characteristics to prevent any accidents caused by fatigue driving. One of the most important features is that the system warns drivers that they need to take an early break</p>
+<h3 id="def">Definitions</h3>
+<table>
+<thead>
+<tr>
+<th>Term</th>
+<th>Definition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>User</td>
+<td>The driver.</td>
+</tr>
+<tr>
+<td>UI</td>
+<td>User interface.</td>
+</tr>
+<tr>
+<td>OpenCV</td>
+<td>Open Source Computer Vision Library</td>
+</tr>
+<tr>
+<td>BSD</td>
+<td>Berkeley Software Distribution</td>
+</tr>
+</tbody>
+</table>
+<h3 id="ref">References</h3>
+<a href="http://cengproject.cankaya.edu.tr/wp-content/uploads/sites/10/2017/12/SDD-ieee-1016-2009.pdf">http://cengproject.cankaya.edu.tr/wp-content/uploads/sites/10/2017/12/SDD-ieee-1016-2009.pdf</a>
+<h3 id="over">Overview</h3>
+<p></p>
+
+<h2 id="designn">2. Architecture Design</h2>
+<h3 id="SDA">Simulation Design Approach</h3>
+<h3 id="UCD">Use Case Diagram</h3>
+<h3 id="AD">Activity Diagram</h3>
+
+<h2 id="arch">3. System Architecture</h2>
+<h3 id="map">Hardware/software mapping</h3>
+<h3 id="ac">Access control and security</h3>
