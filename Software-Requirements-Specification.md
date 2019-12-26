@@ -128,10 +128,9 @@ software quality attributes.</p>
 <h3 id="const">Design and Implementation Constraints</h3>
 <p>In this fatigue detection system, we need two cameras. First one is for tracking the userbehavior and second one is for lane tracking. </p>
 
-<h2 id="feat">3. System Features</h2>
-<h3 id="funct">Functional Requirements</h3>
-<p>The system will run when the user starts the car. If the face detection camera can recognize users’ face, the system will process the images and it will compare the results as time goes by. Since there are two cameras, the system will interact with both and the system will combine the data that obtained from both cameras. If multiple symptoms occur, the system will give alert to the user after the analyze of the symptoms. However, only one of the symptoms occurs the system will decide whether that symptom is important or not. According to these results the system will determine fatigue level and it may give alert if the symptom is important.</p>
-<h2 id="req">4. External Interface Requirements</h2>
+
+
+<h2 id="req">3. External Interface Requirements</h2>
 <h3 id="int">User Interfaces</h3>
 <p><h5>.Front-end software:</h5> Visual Studio C/C++
    <h5>.Back-end software:</h5>  OpenCV
@@ -156,8 +155,10 @@ To develop the fatigue detection system we have decided to use Visual Studio/C++
 </p>
 <h3 id="commn">Communications Interfaces</h3>
 <p>This fatigue detection system should support all semi-autonomous vehicle. The system will make computations and give alert through the vehicles operating system and reflect the alert on the screen of the vehicle.</p>
+<h3 id="funct">Functional Requirements</h3>
+<p>The system will run when the user starts the car. If the face detection camera can recognize users’ face, the system will process the images and it will compare the results as time goes by. Since there are two cameras, the system will interact with both and the system will combine the data that obtained from both cameras. If multiple symptoms occur, the system will give alert to the user after the analyze of the symptoms. However, only one of the symptoms occurs the system will decide whether that symptom is important or not. According to these results the system will determine fatigue level and it may give alert if the symptom is important.</p>
 
-<h2 id="nonf">5. Nonfunctional Requirements</h2>
+<h2 id="nonf">4. Nonfunctional Requirements</h2>
 <h3 id="perf">Performance Requirements</h3>
 <p>The steps given below are to perform the implementation of the fatigue detection system.</p>
 <h4>NORMALIZATION:</h4>
