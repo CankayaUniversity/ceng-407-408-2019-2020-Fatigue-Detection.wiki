@@ -169,8 +169,7 @@ In our system data is too valuable to lose so we need to provide reliable data s
 <h3 id="sec">Security Requirements</h3>
 <p>The security can be customized to the needs of the device. </p>
 <h3 id="quality">Software Quality Attributes</h3>
-<p>
+
 * ACCURACY 
 * FUNCTIONALITY
 * PORTABILITY: The system is based on image processing; therefore, external factors should be considered.
-</p>
