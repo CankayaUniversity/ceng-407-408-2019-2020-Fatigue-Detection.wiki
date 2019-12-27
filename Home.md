@@ -19,4 +19,4 @@ c1611060@student.cankaya.edu.tr
 2. [Web Page](https://berkayekebas.github.io/fd.github.io/)
 4. [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Software-Design-Document)
 
-[Project Report](https://drive.google.com/open?id=1G55gyY3aPOxyin_6Lf9zJ3gGPEHAKeTO)
+[Project Report](https://drive.google.com/file/d/1G55gyY3aPOxyin_6Lf9zJ3gGPEHAKeTO/view?usp=sharing)
