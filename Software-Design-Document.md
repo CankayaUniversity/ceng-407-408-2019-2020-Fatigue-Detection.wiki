@@ -13,6 +13,7 @@
 <li><a href="#SDA">Simulation Design Approach</a></li>
 <li><a href="#UCD">Use Case Diagram</a></li>
 <li><a href="#AD">Activity Diagram</a></li>
+<li><a href="#INT">Interface Design</a></li>
 </ul>
 
 <h3><a href="#arch">3. System Architecture</a></h3>
@@ -24,7 +25,7 @@
 
 <h2 id="intro">1. Introduction</h2>
 <h3 id="purpose">Purpose</h3>
-<p>The purpose of this document is to describe the implementation of the Fatigue Detection System. The Fatigue Detection System is designed for drivers' to detect their fatigue level.</p>
+<p>The purpose of this SDD is to describe the implementation of the Fatigue Detection System. The Fatigue Detection System is designed for drivers' to detect their fatigue level.</p>
 <h3 id="goal">Design Goals</h3><p>In recent years, road accidents have increased significantly. Accidents involving sleepy drivers tend to be particularly serious since the sleepy driver does not have a quick enough reaction time. Therefore, there is a need for a system to measure the fatigue level of driver. Afterwards, according to these measurements, the system alerts the driver when he/she feels drowsy to avoid accidents. The aim of our project is to detect the users' face and observe the change in facial characteristics to prevent any accidents caused by fatigue driving. One of the most important features is that the system warns drivers that they need to take an early break</p>
 <h3 id="def">Definitions</h3>
 <table>
@@ -38,6 +39,10 @@
 <tr>
 <td>User</td>
 <td>The driver.</td>
+</tr>
+<tr>
+<td>SDD</td>
+<td>Software Design Document</td>
 </tr>
 </tbody>
 </table>
@@ -61,11 +66,25 @@ the person who manages the development team. Development team is the group of de
 who work on the project according to schedule. There are some advantages of Scrum. First
 advantage is that it is easier to cope with changes because of short sprints and constant feedback.
 Another advantage is problems can be handled swiftly due to morning meetings. Also, it makes
-it possible to create quality products in scheduled time. [1] Our work plan Was designed according to this guide. We split the necessary tasks into 4 sprints.</p>
+it possible to create quality products in scheduled time. [1] Our work plan was designed according to this guide. </p>
 <h3 id="UCD">Use Case Diagram</h3>
-<img src="https://user-images.githubusercontent.com/48918029/70712653-4f3a2f80-1cf5-11ea-9b8c-7ebd38c6133c.png" alt="">
+<img src="https://user-images.githubusercontent.com/48918029/70712653-4f3a2f80-1cf5-11ea-9b8c-7ebd38c6133c.png" alt=""> <br>
+<b>Description: </b> <br>
+	Figure 2 shows the use case diagram when the driver starts the system. When the user starts the engine, two cameras start to record. While one of them records the users' face, the other one records the road lanes. Each input gets analyzed and the system will check for fatigue symptoms.
+If the recorded symptoms are exceeding the specified limit system will warn the user. <br>
+<b>Initial Step-By-Step Description:</b> <br>
+1. The system starts to get input from cameras.
+<ul>1.1. The dashcam starts recording the driver.</ul>
+<ul>1.2. Front cam starts recording the road lanes.</ul>
+
+2.Analysis of the inputs from the cameras
+<ul>2.1. If there are any fatigue symptoms on the users’ facial expressions it will record it as a symptom.</ul>
+<ul>2.2. If the user does not follow the road lanes it will be recorded as a symptom.</ul>
+3. If recorded symptoms exceed a certain level warn the user.
+
 <h3 id="AD">Activity Diagram</h3>
-<img src="https://user-images.githubusercontent.com/48918029/70712657-52cdb680-1cf5-11ea-8b9d-2eb3ad430989.png" alt="">
+<img src="https://user-images.githubusercontent.com/48918029/70712657-52cdb680-1cf5-11ea-8b9d-2eb3ad430989.png" alt=""><br>
+This diagram shows the flow of the system. When the system starts working, it will get inputs from two different cameras simultaneously (dashcam and front cam) and analyze it for fatigue symptoms. This process repeats as long as the system is on or until fatigue is detected.
 <h2 id="arch">3. System Architecture</h2>
 <h3 id="dm">Data Management</h3>
 <p>This fatigue detection system will work on a computer. Due to this, the data that we obtained from users' driving session will be stored in the computer.</p>
