@@ -6,9 +6,7 @@
 2. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#introduction">Introduction</a></li>
 3. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#fecerec">Face Recognition</a></li>
    3.1.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#whatis">What is Face Recognition?</a><br/>
-   3.2.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#areas"> Areas Where Facial Recognition Is Used</a><br/> 
-   3.5.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#benefits">Benefits of Facial Recognition Systems</a><br/>
-3.5.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#algorithms">Some Examples of Face Recognition Algorithms</a><br/>
+3.2.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#algorithms">Some Examples of Face Recognition Algorithms</a><br/>
 4. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#fatig">How to Detect Fatigue Symptoms</a></li>
  4.1.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#fatigdriver">Detecting the symptoms of fatigue with Driver Behavioral Measures</a></li><br/>
  4.2.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#fatigcar">Detecting the symptoms of fatigue with Driver Vehicle-Based Measures</a></li><br/>
