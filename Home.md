@@ -18,4 +18,4 @@ c1611060@student.cankaya.edu.tr
 3. [Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Software-Requirements-Specification)
 4. [Web Page](https://berkayekebas.github.io/fd.github.io/)
 5. [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Software-Design-Document)
-6. [Project Report (CENG 407) (UPDATED)](https://drive.google.com/open?id=1C72_YcTAfk-o0aJNcxP8PPMV9gl1p3N2)
+6. [Project Report (CENG 407) (UPDATED)](https://drive.google.com/file/d/1D-b8WmhcAjGi4Owu86etAxzvx4ruRtQh/view?usp=sharing)
