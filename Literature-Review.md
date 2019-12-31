@@ -52,30 +52,6 @@ In our report we will be focusing on how to detect fatigue levels of the drivers
 <h3 id="whatis">What is Face Recognition?</h2>
 <p>Facial recognition system is a technology that can identify or verify a person from a digital image or video etc. As compared with other biometrics systems using fingerprint and iris etc. face recognition has distinctive advantages because of its non-contact process. The images can be caught from a distance without any necessary interaction with the person. These systems became very popular in recent years. The facial recognition market is expected to grow to $7.7 billion in 2022 from $4 billion in 2017. That’s because facial recognition has all kinds of commercial applications. It can be used for everything from surveillance to marketing.[3]</p>
 
-<h3 id="areas">Areas Where Facial Recognition Is Used</h2>
-<p>Facial Recognition systems have very wide range of usage area. Some of these areas can be listed as follows:
-
- - Mobile phone manufacturers, such as Apple, for consumer security.
- - Government at airports, via The Department of Homeland Security, to identify individuals who may overstay their visas.
- - Law enforcement through collecting mugshots to compare against databases from local, state, and federal resources.
- - Social media, such as Facebook, to tag individuals in photographs.
- - Business security, as businesses can use facial recognition for entry to their buildings.
- - Marketing, where marketers can use facial recognition to determine age, gender and ethnicity to target specific audiences. [4]</p>
-
-<h3 id="benefits">Benefits of Facial Recognition Systems</h2>
-<p>We have mentioned that facial recognition systems are used in many areas. These uses also give us many benefits. These can be listed as follows:
-<\p>
-<p>
-<lu>
-    <li>No need to physically contact a device for authentication-compared to other contact-based biometric authentication techniques such as fingerprint scanners, which may not work properly if there is dirt on a person’s hand.</li>
-    <li>Improved level of security.</li>
-    <li>Requires less processing compared to other biometric authentication techniques.</li>
-    <li>Easy to integrate with existing security features.</li>
-    <li>Accuracy of readings has improved over time.</li>
-    <li>Can be used to help automate authentication.[4]</li>
-</lu>
-<\p>
-
 <h3 id="algorithms">Some Examples of Face Recognition Algorithms</h2>
 
 <p>This section contains information about facial recognition algorithms that is used for fatigue detection:<\p>
