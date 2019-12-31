@@ -86,6 +86,12 @@ If the recorded symptoms are exceeding the specified limit system will warn the 
 <img src="https://user-images.githubusercontent.com/48918029/70712657-52cdb680-1cf5-11ea-8b9d-2eb3ad430989.png" alt=""><br>
 This diagram shows the flow of the system. When the system starts working, it will get inputs from two different cameras simultaneously (dashcam and front cam) and analyze it for fatigue symptoms. This process repeats as long as the system is on or until fatigue is detected.
 <h3 id="INT">Interface Design</h3>
+<p align="center">
+<img src="https://user-images.githubusercontent.com/48918029/71623919-a8a8c680-2bf0-11ea-95b2-4f6603fb7a98.png" alt="">
+<br/>
+<p align="center">
+<img src="https://user-images.githubusercontent.com/48918029/71623921-aa728a00-2bf0-11ea-8591-c63cb5cff304.png" alt="">
+<br/>
 <p>The user interface will consist of 3 parts. The first one is for cameras. The user will be able to switch between these cameras. The second part will be the output box. This box will print the output of each frame that was received from both cameras. The third part will consist of a dropdown box that contains a different algorithm that can be selected, and a parameter section that will allow the user to change the parameters of the algorithms. After making changes in these parts, the user will be able to click on the ‘Apply’ button and get outputs from different algorithms and parameters. If the fatigue level starts increasing, the output box will give alert both as in text and in sound.</p>
 <h2 id="arch">3. System Architecture</h2>
 <h3 id="dm">Data Management</h3>
