@@ -3,14 +3,15 @@
 
 ## Contents
 1. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#abstract">Abstract</a></li>
-2. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#introduction">Introduction</a></li>
-3. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#fecerec">Face Recognition</a></li>
-   3.1.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#whatis">What is Face Recognition?</a><br/>
-3.2.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#algorithms">Some Examples of Face Recognition Algorithms</a><br/>
-4. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#fatig">How to Detect Fatigue Symptoms</a></li>
- 4.1.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#fatigdriver">Detecting the symptoms of fatigue with Driver Behavioral Measures</a></li><br/>
- 4.2.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#fatigcar">Detecting the symptoms of fatigue with Driver Vehicle-Based Measures</a></li><br/>
-5. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#references">References</a></li>
+2. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#real">Introduction</a></li>
+3. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#introduction">Real Time-based Fatigue Detection Systems</a></li>
+4. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#fecerec">Face Recognition</a></li>
+   4.1.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#whatis">What is Face Recognition?</a><br/>
+4.2.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#algorithms">Some Examples of Face Recognition Algorithms</a><br/>
+5. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#fatig">How to Detect Fatigue Symptoms</a></li>
+ 5.1.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#fatigdriver">Detecting the symptoms of fatigue with Driver Behavioral Measures</a></li><br/>
+ 5.2.<a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#fatigcar">Detecting the symptoms of fatigue with Driver Vehicle-Based Measures</a></li><br/>
+6. <a href="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review#references">References</a></li>
 
 
 <h2 id="abstract">Abstract</h3>
@@ -21,18 +22,18 @@
 
 <h2 id="introduction">Introduction</h3>
 
-<p>  According to TÜİK, at the end of the December of 2018, there are 22 million vehicles registered in Turkey, 54.2% automobie, 16.4% vans, 14% motorcycle, 8.3% tractors, 3.7% trucks, 2.1% minibuses, 1% buses and 0.3% constituted special purpose vehicles.Over the years vehicle numbers increased steadily as you see down below<\p>
+<p>  According to TÜİK, at the end of the December of 2018, there are 22 million vehicles registered in Turkey, 54.2% automobile, 16.4% vans, 14% motorcycle, 8.3% tractors, 3.7% trucks, 2.1% minibusses, 1% buses and 0.3% constituted special purpose vehicles. Over the years vehicle numbers increased steadily as you see down below.<\p>
 <p align="center">
 <img src="https://user-images.githubusercontent.com/48918029/67710772-a7c99d80-f9d1-11e9-8828-972517251c67.png" alt="">
 <br/>
 Figure 1 - Comparison of Total Vehicle Numbers in Turkey
 <\p>
 <p>
-Rapid increase of vehicles in traffic cause increase of accidents that take place in our country. People who are responsible from these accidents 89.5% are the drivers. One of the main cause of these accidents is fatigue driving.
+The rapid increase in vehicles in traffic causes an increase in accidents that take place in our country. People who are responsible for these accidents 89.5% are the drivers. One of the main causes of these accidents is fatigued driving.
 <\p>
 
 <p>
-There are some already made fatigue detection systems based on lane position, steering wheel movements, pedal use and brain signals (by using sensor attached to skin). They are for analyzing behavior of the driver on the road.Also another type of fatigue detection system that is based on face recognition which depends on analyzing the gestures of the driver. It is for detecting symptoms listed below;
+There are some already made fatigue detection systems based on lane position, steering wheel movements, pedal use and brain signals (by using a sensor attached to the skin). They are for analyzing the behavior of the driver on the road. Also, another type of fatigue detection system that is based on face recognition which depends on analyzing the gestures of the driver. It is for detecting symptoms listed below;
 <\p>
 
 * blinking frequency
@@ -41,16 +42,22 @@ There are some already made fatigue detection systems based on lane position, st
 * fixed gaze
 
 <p>
-If any of these symptoms are detected frequently, system will alert the driver. When drivers are fatigued, their alertness level and response time reduces which can cause an accident. 
+If any of these symptoms are detected frequently, the system will alert the driver. When drivers are fatigued, their alertness level and response time reduces which can cause an accident. 
 <\p>
 <p>
-In our report we will be focusing on how to detect fatigue levels of the drivers and warn them based on its results .In our system we will use image processing, machine learning and statistics in necessary areas.
+In our document we will be focusing on how to detect fatigue levels of the drivers and warn them based on its results .In our system we will use image processing, machine learning and statistics in necessary areas.
 <\p>
+
+<h2 id="real">Real Time-based Fatigue Detection Systems</h3>
+<p>
+Drivers’ fatigue detection is a car safety technology that helps them for preventing possible accidents caused by the fatigued driver. Several manufacturers, such as Audi, Volvo, and Mercedes, currently come with drowsiness detection systems that monitor a vehicle’s movements (steering wheel actions, lane deviation, time-driven, etc.). When drowsiness is detected, drivers are typically warned with a sound and the appearance of a coffee cup icon as an indicator on the vehicles’ dashboard.
+</p>
 
 <h2 id="facerec">Face Recognition</h3>
 
 <h3 id="whatis">What is Face Recognition?</h2>
 <p>Facial recognition system is a technology that can identify or verify a person from a digital image or video etc. As compared with other biometrics systems using fingerprint and iris etc. face recognition has distinctive advantages because of its non-contact process. The images can be caught from a distance without any necessary interaction with the person. These systems became very popular in recent years. The facial recognition market is expected to grow to $7.7 billion in 2022 from $4 billion in 2017. That’s because facial recognition has all kinds of commercial applications. It can be used for everything from surveillance to marketing.[3]</p>
+
 
 <h3 id="algorithms">Some Examples of Face Recognition Algorithms</h2>
 
