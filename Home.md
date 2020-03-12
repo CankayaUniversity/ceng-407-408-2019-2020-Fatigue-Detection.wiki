@@ -13,7 +13,7 @@ c1611060@student.cankaya.edu.tr
 ### Advisor:
 * Abdül Kadir Görür
 ## Contents: 
-1. [Work Plan 407](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Work-Plan)
+1. [Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Work-Plan)
 2. [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Literature-Review)
 3. [Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wiki/Software-Requirements-Specification)
 4. [Web Page](https://berkayekebas.github.io/fd.github.io/)
