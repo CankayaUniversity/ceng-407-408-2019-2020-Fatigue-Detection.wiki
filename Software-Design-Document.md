@@ -97,22 +97,15 @@ This diagram shows the flow of the system. When the system starts working, it wi
 <h3 id="dm">Data Management</h3>
 <p>This fatigue detection system will work on a computer. Due to this, the data that we obtained from users' driving session will be stored in the computer.</p>
 <h3 id="map">Hardware/software mapping</h3>
-<img src="https://i.hizliresim.com/p5lBbL.png"> <br>
+<img src="https://user-images.githubusercontent.com/48918029/83660226-3e47e800-a5cd-11ea-9caa-0b30117b7abf.png"> <br>
 <ul>
 <li>Camera 1: This camera will be used for monitoring drivers' behaviour.</li>
 <li>Camera 2: This camera will be used for lane tracking.</li>
 </ul>
 <b>Preprocessing</b>
 <p>
-Preprocessing can be refered as preperation process of giving the data that was obtained from camera 1 and camera 2 as our input for next step(ML Techniques). We will be using OpenCV library for this process.
+Preprocessing can be refered as preperation process of giving the data that was obtained from camera 1 and camera 2. We will be using OpenCV library for this process.
 </p>
-<b>Machine Learning Techniques</b>
-<p>
-The process of learning begins with observations of data, such as examples, direct experience, or instruction, in order to look for patterns in data and make better decisions in the future based on the examples that we provide. There are three type of machine learning techniques: <br>
-1. Unsupervised Learning<br>
-2. Supervised Learning<br>
-3. Reinforcement Learning<br>
-We will use Scikit Learn, Tensorflow/Keras libraries for the Fatigue Detection system.
 </p>
 <h3 id="ac">Access control and security</h3>
 <p>In this system, when the driver starts to drive and the system starts to receive input. We store the data and only the computer uses the data we obtain while the driver is driving. Therefore, no security problems will be encountered.</p>
