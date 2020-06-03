@@ -112,14 +112,14 @@ https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wi
 </tr>
 </tbody>
 </table>
-# 6. Detailed Test Cases
+<h1>6. Detailed Test Cases</h1>
 <h2>TI.Cam.Swc.But</h2>
 <img>
 <h2>TI.Fat.But</h2>
 <img>
 <h2>TI.Exit</h2>
 <img>
-# 7. Test Results
+<h1>7. Test Results</h1>
 <h2>Individual Test Results </h2>
 <table>
 <tbody>
@@ -191,8 +191,8 @@ https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wi
 <td>TI.Fat.Res</td>
 <td>H</td>
 <td>12.05.2020</td>
-<td>Fail</td>
 <td>Damla Ebru Parlak</td>
+<td>Fail</td>
 <td>Symptom detection error</td>
 </tr>
 <tr>
