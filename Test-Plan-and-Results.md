@@ -239,14 +239,6 @@ https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wi
 <td>TI.Fat.Res</td>
 <td>H</td>
 <td>20.05.2020</td>
-<td>Damla Ebru Parlak</td>
-<td>Fail</td>
-<td>Accuracy lower than expected (85%)</td>
-</tr>
-<tr>
-<td>TI.Fat.Res</td>
-<td>H</td>
-<td>20.05.2020</td>
 <td>İrem Kaymakçılar</td>
 <td>Fail</td>
 <td>Accuracy lower than expected (85%)</td>
