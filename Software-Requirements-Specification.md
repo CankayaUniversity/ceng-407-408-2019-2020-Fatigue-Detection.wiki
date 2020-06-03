@@ -98,11 +98,8 @@
 <h4>User Interfaces</h4>
 <p>Since the fatigue detection system does not require sign up or login options, when the system starts working the main screen should pop up. This main screen will contain different kinds of information. These can be described as:</p>
 <ul>
-<li>The user can select which algorithm can be used for fatigue detection</li>
-<li>The parameters will be adjustable </li>
-<li>The screen will show which algorithm is running,</li>
-<li>What parameters are used while the algorithm running,</li>
-<li>When the input is given to the system, what outputs are obtained from this input</li>
+<li>When the input is given to the system, what outputs are obtained from this input.</li>
+<li>While the screen is operating user can see the fatigue level of the driver.</li>
 </ul>
 <h4>Hardware Interfaces</h4>
 To be able to obtain inputs in this system the user will need two different cameras:
@@ -114,9 +111,10 @@ To be able to obtain inputs in this system the user will need two different came
 <h4>Software Interfaces</h4>
 The machine that will be used for this fatigue detection system should have these libraries: 
 <ul>
+<li>Python</li>
 <li>OpenCV</li>
-<li>Scikit Learn</li>
-<li>TensorFlow/Keras</li>
+<li>numpy</li>
+<li>markdown</li>
 </ul>
 
 <h4>Communications Interfaces</h4>
