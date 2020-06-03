@@ -85,14 +85,14 @@ This diagram shows the flow of the system. When the system starts working, it wi
 <p align="center">
 <b>Figure 1 - UI design (Dash camera is selected)</b>
 <br/>
-<img src="https://cdn.discordapp.com/attachments/700290244595023883/715557029787336734/unknown.png" alt="">
+<img src="https://user-images.githubusercontent.com/48918029/83662597-608f3500-a5d0-11ea-9bb5-4ad5261536cf.png" alt="">
 <br/>
 <p align="center">
 <b>Figure 2 - UI design (Front camera is selected)</b>
 <br/>
-<img src="https://cdn.discordapp.com/attachments/700290244595023883/715557029787336734/unknown.png" alt="">
+<img src="https://user-images.githubusercontent.com/48918029/83662814-b237bf80-a5d0-11ea-8ab9-fa2e75b70d00.png" alt="">
 <br/>
-<p>The user interface will consist of 3 parts. The first one is for cameras. The user will be able to switch between these cameras. The second part will be the output box. This box will print the output of each frame that was received from both cameras. The third part will consist of a dropdown box that contains a different algorithm that can be selected, and a parameter section that will allow the user to change the parameters of the algorithms. After making changes in these parts, the user will be able to click on the ‘Apply’ button and get outputs from different algorithms and parameters. If the fatigue level starts increasing, the output box will give alert both as in text and in sound.</p>
+<p>The user interface will consist of 2 parts. The first one is for cameras. The user will be able to switch between these cameras. The second part will be the output box. This box will print the output of each frame that was received from both cameras. If the fatigue level starts increasing, the output box will give alert both as in text and in sound.</p>
 <h2 id="arch">3. System Architecture</h2>
 <h3 id="dm">Data Management</h3>
 <p>This fatigue detection system will work on a computer. Due to this, the data that we obtained from users' driving session will be stored in the computer.</p>
