@@ -114,11 +114,11 @@ https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wi
 </table>
 <h1>6. Detailed Test Cases</h1>
 <h2>TI.Cam.Swc.But</h2>
-<img>
+<img src="https://user-images.githubusercontent.com/38735984/83734298-78f66280-a657-11ea-97f0-d9866681db8a.png">
 <h2>TI.Fat.But</h2>
-<img>
+<img src="https://user-images.githubusercontent.com/38735984/83734884-426d1780-a658-11ea-945f-80e77748e662.png">
 <h2>TI.Exit</h2>
-<img>
+<img src="https://user-images.githubusercontent.com/38735984/83734930-53b62400-a658-11ea-9f42-97c4e2409006.png">
 <h1>7. Test Results</h1>
 <h2>Individual Test Results </h2>
 <table>
