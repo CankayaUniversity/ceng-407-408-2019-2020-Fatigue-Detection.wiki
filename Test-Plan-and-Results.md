@@ -244,7 +244,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Fatigue-Detection/wi
 <td>Accuracy lower than expected (85%)</td>
 </tr>
 <tr>
-<td>TI.Fat.Res</td>
+<td>TI.Exit</td>
 <td>H</td>
 <td>18.04.2020</td>
 <td>Berkay Ekebaş</td>
