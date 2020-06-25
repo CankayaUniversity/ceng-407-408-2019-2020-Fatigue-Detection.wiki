@@ -22,3 +22,4 @@ c1611060@student.cankaya.edu.tr
 7. [Project Presentation](https://www.dropbox.com/s/he7nq327tiwtag0/ceng407_v1.pptx?dl=0)
 8. [Test Plan](https://drive.google.com/file/d/1K_-wsg-8qdWSVZLf1sqS4IiqOVx_X2OO/view?usp=sharing)
 9. [Project Report (CENG 408)](https://berkayekebas.github.io/fd.github.io/document/ceng408rapor.pdf)
+10. [Project Presentation (CENG 408)](https://drive.google.com/file/d/1eGFvUVFhw2XOIr7DB9Lg8uxHFrTMN4yC/view?usp=sharing)
